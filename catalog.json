@@ -820,31 +820,31 @@
       "tagPrefix": "reader",
       "latest": {
         "versionName": "1.15.1-test",
-        "versionCode": 54,
+        "versionCode": 55,
         "tag": "reader-v1.15.1-test",
         "releaseName": "瑤芯閱讀器 1.15.1-test",
         "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.1-test",
         "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.1-test/yaoxin-reader-1.15.1-test.apk",
         "assetName": "yaoxin-reader-1.15.1-test.apk",
-        "sha256": "fb42fb7114f64cf5a8324b3b081c65f1f4472f4121fe976e2e05585bbba0ee54",
+        "sha256": "3849c82038286c3965ea726d842626c5369d4f3eae7d43356ca3bfed394f4a7e",
         "sizeBytes": 3475331,
         "publishedAt": "2026-11-28T16:41:47Z",
-        "changelog": "閱讀器 1.15.1-test：由 1.15.0 源碼重新編譯，加上測試版標記與版碼 54，方便從 1.15.0(53) 直接更新；書庫、分類與閱讀進度保留。",
+        "changelog": "閱讀器 1.15.1：由官方 1.15.1 源碼重新編譯，版碼 55（舊的 54 版資產已保留為 -code54）；書庫與閱讀進度保留。",
         "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
       },
       "versions": [
         {
           "versionName": "1.15.1-test",
-          "versionCode": 54,
+          "versionCode": 55,
           "tag": "reader-v1.15.1-test",
           "releaseName": "瑤芯閱讀器 1.15.1-test",
           "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.1-test",
           "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.1-test/yaoxin-reader-1.15.1-test.apk",
           "assetName": "yaoxin-reader-1.15.1-test.apk",
-          "sha256": "fb42fb7114f64cf5a8324b3b081c65f1f4472f4121fe976e2e05585bbba0ee54",
+          "sha256": "3849c82038286c3965ea726d842626c5369d4f3eae7d43356ca3bfed394f4a7e",
           "sizeBytes": 3475331,
           "publishedAt": "2026-11-28T16:41:47Z",
-          "changelog": "閱讀器 1.15.1-test：由 1.15.0 源碼重新編譯，加上測試版標記與版碼 54，方便從 1.15.0(53) 直接更新；書庫、分類與閱讀進度保留。",
+          "changelog": "閱讀器 1.15.1：由官方 1.15.1 源碼重新編譯，版碼 55（舊的 54 版資產已保留為 -code54）；書庫與閱讀進度保留。",
           "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
         },
         {
@@ -1222,5 +1222,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-28T23:19:55Z"
+  "generatedAt": "2026-11-28T23:20:33Z"
 }
