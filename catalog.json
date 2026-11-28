@@ -833,20 +833,34 @@
       "packageName": "tw.dafeiyu.mangashelf",
       "tagPrefix": "reader",
       "latest": {
-        "versionName": "1.15.1-test",
-        "versionCode": 55,
-        "tag": "reader-v1.15.1-test",
-        "releaseName": "瑤芯閱讀器 1.15.1-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.1-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.1-test/yaoxin-reader-1.15.1-test.apk",
-        "assetName": "yaoxin-reader-1.15.1-test.apk",
-        "sha256": "3849c82038286c3965ea726d842626c5369d4f3eae7d43356ca3bfed394f4a7e",
+        "versionName": "1.15.2-test",
+        "versionCode": 56,
+        "tag": "reader-v1.15.2-test",
+        "releaseName": "瑤芯閱讀器 1.15.2-test",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.2-test",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.2-test/yaoxin-reader-1.15.2-test.apk",
+        "assetName": "yaoxin-reader-1.15.2-test.apk",
+        "sha256": "205fb2464c5e2f7f303382dbcd6c8d54fc7c65a56fbd8a236d6d84418a4e61fa",
         "sizeBytes": 3475331,
-        "publishedAt": "2026-11-28T16:41:47Z",
-        "changelog": "閱讀器 1.15.1：由官方 1.15.1 源碼重新編譯，版碼 55（舊的 54 版資產已保留為 -code54）；書庫與閱讀進度保留。",
+        "publishedAt": "2026-11-28T23:36:56Z",
+        "changelog": "閱讀器 1.15.2：官方 1.15.2 源碼編譯，版碼 56；書庫、分類與閱讀進度保留。",
         "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
       },
       "versions": [
+        {
+          "versionName": "1.15.2-test",
+          "versionCode": 56,
+          "tag": "reader-v1.15.2-test",
+          "releaseName": "瑤芯閱讀器 1.15.2-test",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.2-test",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.2-test/yaoxin-reader-1.15.2-test.apk",
+          "assetName": "yaoxin-reader-1.15.2-test.apk",
+          "sha256": "205fb2464c5e2f7f303382dbcd6c8d54fc7c65a56fbd8a236d6d84418a4e61fa",
+          "sizeBytes": 3475331,
+          "publishedAt": "2026-11-28T23:36:56Z",
+          "changelog": "閱讀器 1.15.2：官方 1.15.2 源碼編譯，版碼 56；書庫、分類與閱讀進度保留。",
+          "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
+        },
         {
           "versionName": "1.15.1-test",
           "versionCode": 55,
@@ -1236,5 +1250,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-28T23:36:51Z"
+  "generatedAt": "2026-11-28T23:37:02Z"
 }
