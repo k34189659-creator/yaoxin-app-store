@@ -763,20 +763,34 @@
       "packageName": "tw.dafeiyu.mangashelf",
       "tagPrefix": "reader",
       "latest": {
-        "versionName": "1.15.0",
-        "versionCode": 53,
-        "tag": "reader-v1.15.0",
-        "releaseName": "瑤芯閱讀器 1.15.0",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.0",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.0/yaoxin-reader-1.15.0.apk",
-        "assetName": "yaoxin-reader-1.15.0.apk",
-        "sha256": "8cbc29fde2bd449d1d997a193c87099d632ddfbb05eb0d99916f6ce0b526b7ff",
+        "versionName": "1.15.1-test",
+        "versionCode": 54,
+        "tag": "reader-v1.15.1-test",
+        "releaseName": "瑤芯閱讀器 1.15.1-test",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.1-test",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.1-test/yaoxin-reader-1.15.1-test.apk",
+        "assetName": "yaoxin-reader-1.15.1-test.apk",
+        "sha256": "fb42fb7114f64cf5a8324b3b081c65f1f4472f4121fe976e2e05585bbba0ee54",
         "sizeBytes": 3475331,
-        "publishedAt": "2026-11-28T16:34:07Z",
-        "changelog": "閱讀器 1.15.0：延續書庫救援與 V6 介面，修正與效能調整；保留原有書庫、分類與閱讀進度。",
+        "publishedAt": "2026-11-28T16:41:47Z",
+        "changelog": "閱讀器 1.15.1-test：由 1.15.0 源碼重新編譯，加上測試版標記與版碼 54，方便從 1.15.0(53) 直接更新；書庫、分類與閱讀進度保留。",
         "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
       },
       "versions": [
+        {
+          "versionName": "1.15.1-test",
+          "versionCode": 54,
+          "tag": "reader-v1.15.1-test",
+          "releaseName": "瑤芯閱讀器 1.15.1-test",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.1-test",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.1-test/yaoxin-reader-1.15.1-test.apk",
+          "assetName": "yaoxin-reader-1.15.1-test.apk",
+          "sha256": "fb42fb7114f64cf5a8324b3b081c65f1f4472f4121fe976e2e05585bbba0ee54",
+          "sizeBytes": 3475331,
+          "publishedAt": "2026-11-28T16:41:47Z",
+          "changelog": "閱讀器 1.15.1-test：由 1.15.0 源碼重新編譯，加上測試版標記與版碼 54，方便從 1.15.0(53) 直接更新；書庫、分類與閱讀進度保留。",
+          "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
+        },
         {
           "versionName": "1.15.0",
           "versionCode": 53,
@@ -1152,5 +1166,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-28T16:34:10Z"
+  "generatedAt": "2026-11-28T16:41:53Z"
 }
