@@ -7,20 +7,34 @@
       "packageName": "com.xiaojing.yaoxindownloader",
       "tagPrefix": "downloader",
       "latest": {
-        "versionName": "2.3.2-test",
-        "versionCode": 17,
-        "tag": "downloader-v2.3.2-test",
-        "releaseName": "瑤芯下載器 2.3.2-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/downloader-v2.3.2-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/downloader-v2.3.2-test/yaoxin-downloader-2.3.2-test.apk",
-        "assetName": "yaoxin-downloader-2.3.2-test.apk",
-        "sha256": "db06c1b0921bdb3ecef9d1b9a4b37bddb17247f92534b3c4e23ced34ff97bb74",
-        "sizeBytes": 14239702,
-        "publishedAt": "2026-11-27T19:32:52Z",
-        "changelog": "版本基線更新以識別本次回退；保留原下載與自動裁剪功能，未改既有分享行為。",
+        "versionName": "2.3.3-test",
+        "versionCode": 18,
+        "tag": "downloader-v2.3.3-test",
+        "releaseName": "瑤芯下載器 2.3.3-test",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/downloader-v2.3.3-test",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/downloader-v2.3.3-test/yaoxin-downloader-2.3.3-test.apk",
+        "assetName": "yaoxin-downloader-2.3.3-test.apk",
+        "sha256": "a36213d111eaf62df894749fd2a4e0de6808c9cc59e4386cbb0a9ad8f18632d3",
+        "sizeBytes": 14270562,
+        "publishedAt": "2026-11-28T18:46:44Z",
+        "changelog": "下載器 2.3.3：修正重複色資源與合併遺留的 Activity 參照、補齊自動裁剪測試素材；下載與裁剪功能不變。",
         "signerSha256": "25612fdf24f8848075a1bed96dc53c0fe5a6e6e4897552ab3b4b7f94fd4a0e71"
       },
       "versions": [
+        {
+          "versionName": "2.3.3-test",
+          "versionCode": 18,
+          "tag": "downloader-v2.3.3-test",
+          "releaseName": "瑤芯下載器 2.3.3-test",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/downloader-v2.3.3-test",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/downloader-v2.3.3-test/yaoxin-downloader-2.3.3-test.apk",
+          "assetName": "yaoxin-downloader-2.3.3-test.apk",
+          "sha256": "a36213d111eaf62df894749fd2a4e0de6808c9cc59e4386cbb0a9ad8f18632d3",
+          "sizeBytes": 14270562,
+          "publishedAt": "2026-11-28T18:46:44Z",
+          "changelog": "下載器 2.3.3：修正重複色資源與合併遺留的 Activity 參照、補齊自動裁剪測試素材；下載與裁剪功能不變。",
+          "signerSha256": "25612fdf24f8848075a1bed96dc53c0fe5a6e6e4897552ab3b4b7f94fd4a0e71"
+        },
         {
           "versionName": "2.3.2-test",
           "versionCode": 17,
@@ -1166,5 +1180,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-28T16:41:53Z"
+  "generatedAt": "2026-11-28T18:46:51Z"
 }
