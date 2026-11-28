@@ -599,20 +599,34 @@
       "packageName": "com.xiaojing.yaoxinnotebook",
       "tagPrefix": "yaoxinnotebook",
       "latest": {
-        "versionName": "2.5.1-test",
-        "versionCode": 12,
-        "tag": "yaoxinnotebook-v2.5.1-test",
-        "releaseName": "瑤芯的小本本 2.5.1-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/yaoxinnotebook-v2.5.1-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/yaoxinnotebook-v2.5.1-test/yaoxin-yaoxinnotebook-2.5.1-test.apk",
-        "assetName": "yaoxin-yaoxinnotebook-2.5.1-test.apk",
-        "sha256": "3d121277801762283a85bae45770be2168aba602ded94a2b51d62f8039a3eb1a",
-        "sizeBytes": 12906002,
-        "publishedAt": "2026-11-27T21:26:34Z",
-        "changelog": "小本本 2.5.1：修正行事曆版面回歸測試與實際 UI 不一致（改用現有 btnModeMonth／btnPrevMonth 等入口），行事曆日/月檢視與筆記資料不變。",
+        "versionName": "2.5.2-test",
+        "versionCode": 13,
+        "tag": "yaoxinnotebook-v2.5.2-test",
+        "releaseName": "瑤芯的小本本 2.5.2-test",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/yaoxinnotebook-v2.5.2-test",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/yaoxinnotebook-v2.5.2-test/yaoxin-yaoxinnotebook-2.5.2-test.apk",
+        "assetName": "yaoxin-yaoxinnotebook-2.5.2-test.apk",
+        "sha256": "e74c4c406a2f5c12fd942c4887fd5c657be30bd4deab24febccfc68cc6ebe60d",
+        "sizeBytes": 12908786,
+        "publishedAt": "2026-11-28T22:20:58Z",
+        "changelog": "小本本 2.5.2：行事曆與筆記介面調整，測試 28 項全過；筆記資料格式與既有內容不變。",
         "signerSha256": "0356e1877e9c319bb4abf87bf7a165d61f7600c83bf1de1692ae1d5dd2b9ca21"
       },
       "versions": [
+        {
+          "versionName": "2.5.2-test",
+          "versionCode": 13,
+          "tag": "yaoxinnotebook-v2.5.2-test",
+          "releaseName": "瑤芯的小本本 2.5.2-test",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/yaoxinnotebook-v2.5.2-test",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/yaoxinnotebook-v2.5.2-test/yaoxin-yaoxinnotebook-2.5.2-test.apk",
+          "assetName": "yaoxin-yaoxinnotebook-2.5.2-test.apk",
+          "sha256": "e74c4c406a2f5c12fd942c4887fd5c657be30bd4deab24febccfc68cc6ebe60d",
+          "sizeBytes": 12908786,
+          "publishedAt": "2026-11-28T22:20:58Z",
+          "changelog": "小本本 2.5.2：行事曆與筆記介面調整，測試 28 項全過；筆記資料格式與既有內容不變。",
+          "signerSha256": "0356e1877e9c319bb4abf87bf7a165d61f7600c83bf1de1692ae1d5dd2b9ca21"
+        },
         {
           "versionName": "2.5.1-test",
           "versionCode": 12,
@@ -1194,5 +1208,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-28T18:55:59Z"
+  "generatedAt": "2026-11-28T22:21:04Z"
 }
