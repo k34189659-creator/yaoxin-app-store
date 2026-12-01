@@ -627,20 +627,34 @@
       "packageName": "com.xiaojing.yaoxinnotebook",
       "tagPrefix": "yaoxinnotebook",
       "latest": {
-        "versionName": "2.5.6-test",
-        "versionCode": 17,
-        "tag": "yaoxinnotebook-v2.5.6-test",
-        "releaseName": "瑤芯的小本本 2.5.6-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/yaoxinnotebook-v2.5.6-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/yaoxinnotebook-v2.5.6-test/yaoxin-yaoxinnotebook-2.5.6-test.apk",
-        "assetName": "yaoxin-yaoxinnotebook-2.5.6-test.apk",
-        "sha256": "a16bf910455d3edcbb4f3ad28de3db98e572b0594bde924a7491f3a50c0f4132",
-        "sizeBytes": 13364569,
-        "publishedAt": "2026-12-01T21:55:58Z",
-        "changelog": "小本本 2.5.6：Porcelain Atelier 介面版本，版碼提升；筆記與帳本資料格式不變，33 項測試全過。",
+        "versionName": "2.5.7-test",
+        "versionCode": 18,
+        "tag": "yaoxinnotebook-v2.5.7-test",
+        "releaseName": "瑤芯的小本本 2.5.7-test",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/yaoxinnotebook-v2.5.7-test",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/yaoxinnotebook-v2.5.7-test/yaoxin-yaoxinnotebook-2.5.7-test.apk",
+        "assetName": "yaoxin-yaoxinnotebook-2.5.7-test.apk",
+        "sha256": "a24cebda1b759e774c820c30f2b6ad0969fed97f0368ab6679df68116c657d8b",
+        "sizeBytes": 13375375,
+        "publishedAt": "2026-12-01T23:38:02Z",
+        "changelog": "小本本 2.5.7：櫻花鑲嵌（Sakura Inlaid）視覺版，圖示與日夜色票調整；筆記與帳本資料格式不變，33 項測試全過。",
         "signerSha256": "0356e1877e9c319bb4abf87bf7a165d61f7600c83bf1de1692ae1d5dd2b9ca21"
       },
       "versions": [
+        {
+          "versionName": "2.5.7-test",
+          "versionCode": 18,
+          "tag": "yaoxinnotebook-v2.5.7-test",
+          "releaseName": "瑤芯的小本本 2.5.7-test",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/yaoxinnotebook-v2.5.7-test",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/yaoxinnotebook-v2.5.7-test/yaoxin-yaoxinnotebook-2.5.7-test.apk",
+          "assetName": "yaoxin-yaoxinnotebook-2.5.7-test.apk",
+          "sha256": "a24cebda1b759e774c820c30f2b6ad0969fed97f0368ab6679df68116c657d8b",
+          "sizeBytes": 13375375,
+          "publishedAt": "2026-12-01T23:38:02Z",
+          "changelog": "小本本 2.5.7：櫻花鑲嵌（Sakura Inlaid）視覺版，圖示與日夜色票調整；筆記與帳本資料格式不變，33 項測試全過。",
+          "signerSha256": "0356e1877e9c319bb4abf87bf7a165d61f7600c83bf1de1692ae1d5dd2b9ca21"
+        },
         {
           "versionName": "2.5.6-test",
           "versionCode": 17,
@@ -1320,5 +1334,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-01T21:56:14Z"
+  "generatedAt": "2026-12-01T23:38:17Z"
 }
