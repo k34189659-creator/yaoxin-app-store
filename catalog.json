@@ -987,20 +987,34 @@
       "packageName": "tw.dafeiyu.mangashelf",
       "tagPrefix": "reader",
       "latest": {
-        "versionName": "1.15.3-test",
-        "versionCode": 57,
-        "tag": "reader-v1.15.3-test",
-        "releaseName": "瑤芯閱讀器 1.15.3-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.3-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.3-test/yaoxin-reader-1.15.3-test.apk",
-        "assetName": "yaoxin-reader-1.15.3-test.apk",
-        "sha256": "15b26d5aade56fafcc2362bc87553901066c6a78e7709a8b43886acaf28eb583",
-        "sizeBytes": 3479427,
-        "publishedAt": "2026-11-29T11:05:35Z",
-        "changelog": "閱讀器 1.15.3：官方 1.15.3 源碼編譯，版碼 57；書庫、分類、雲端同步與閱讀進度保留。",
+        "versionName": "1.15.4",
+        "versionCode": 58,
+        "tag": "reader-v1.15.4",
+        "releaseName": "瑤芯閱讀器 1.15.4",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.4",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.4/yaoxin-reader-1.15.4.apk",
+        "assetName": "yaoxin-reader-1.15.4.apk",
+        "sha256": "ccfd414b526565166cd9c1b663ee5ae7bfed3a2849aa743390122b2052a27e69",
+        "sizeBytes": 3483579,
+        "publishedAt": "2026-12-02T12:03:18Z",
+        "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
         "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
       },
       "versions": [
+        {
+          "versionName": "1.15.4",
+          "versionCode": 58,
+          "tag": "reader-v1.15.4",
+          "releaseName": "瑤芯閱讀器 1.15.4",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.4",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.4/yaoxin-reader-1.15.4.apk",
+          "assetName": "yaoxin-reader-1.15.4.apk",
+          "sha256": "ccfd414b526565166cd9c1b663ee5ae7bfed3a2849aa743390122b2052a27e69",
+          "sizeBytes": 3483579,
+          "publishedAt": "2026-12-02T12:03:18Z",
+          "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
+          "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
+        },
         {
           "versionName": "1.15.3-test",
           "versionCode": 57,
@@ -1418,5 +1432,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-02T12:03:11Z"
+  "generatedAt": "2026-12-02T12:03:30Z"
 }
