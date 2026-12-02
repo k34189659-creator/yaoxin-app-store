@@ -205,20 +205,34 @@
       "packageName": "tw.dafeiyu.store",
       "tagPrefix": "store",
       "latest": {
-        "versionName": "1.5.0-test",
-        "versionCode": 24,
-        "tag": "store-v1.5.0-test",
-        "releaseName": "瑤芯應用商店 1.5.0-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/store-v1.5.0-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/store-v1.5.0-test/yaoxin-store-1.5.0-test.apk",
-        "assetName": "yaoxin-store-1.5.0-test.apk",
-        "sha256": "2a30529871a1875e736fb9c7feb706821388ce53c1c73983cb28b5bc68738a8e",
-        "sizeBytes": 13032835,
-        "publishedAt": "2026-11-27T19:33:38Z",
-        "changelog": "V6 視覺系統（日夜 Compose 與 XML 色票、v1.1 角色素材）；下載、安裝與更新流程不變。",
+        "versionName": "1.5.1-test",
+        "versionCode": 25,
+        "tag": "store-v1.5.1-test",
+        "releaseName": "瑤芯應用商店 1.5.1-test",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/store-v1.5.1-test",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/store-v1.5.1-test/yaoxin-store-1.5.1-test.apk",
+        "assetName": "yaoxin-store-1.5.1-test.apk",
+        "sha256": "7bf1c423f8ea9ec876317b129c62bde0a2a1dc6fdfc90023be37f0a04bd8f228",
+        "sizeBytes": 12234294,
+        "publishedAt": "2026-12-02T11:59:49Z",
+        "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
         "signerSha256": "5014318082dcddcb49c9854eb48c87f0d41708c08c5735e885b27b6ef6a06d93"
       },
       "versions": [
+        {
+          "versionName": "1.5.1-test",
+          "versionCode": 25,
+          "tag": "store-v1.5.1-test",
+          "releaseName": "瑤芯應用商店 1.5.1-test",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/store-v1.5.1-test",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/store-v1.5.1-test/yaoxin-store-1.5.1-test.apk",
+          "assetName": "yaoxin-store-1.5.1-test.apk",
+          "sha256": "7bf1c423f8ea9ec876317b129c62bde0a2a1dc6fdfc90023be37f0a04bd8f228",
+          "sizeBytes": 12234294,
+          "publishedAt": "2026-12-02T11:59:49Z",
+          "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
+          "signerSha256": "5014318082dcddcb49c9854eb48c87f0d41708c08c5735e885b27b6ef6a06d93"
+        },
         {
           "versionName": "1.5.0-test",
           "versionCode": 24,
@@ -1376,5 +1390,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-02T11:59:42Z"
+  "generatedAt": "2026-12-02T12:00:39Z"
 }
