@@ -1001,20 +1001,34 @@
       "packageName": "tw.dafeiyu.mangashelf",
       "tagPrefix": "reader",
       "latest": {
-        "versionName": "1.15.4",
-        "versionCode": 58,
-        "tag": "reader-v1.15.4",
-        "releaseName": "瑤芯閱讀器 1.15.4",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.4",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.4/yaoxin-reader-1.15.4.apk",
-        "assetName": "yaoxin-reader-1.15.4.apk",
-        "sha256": "ccfd414b526565166cd9c1b663ee5ae7bfed3a2849aa743390122b2052a27e69",
+        "versionName": "1.15.5",
+        "versionCode": 59,
+        "tag": "reader-v1.15.5",
+        "releaseName": "瑤芯閱讀器 1.15.5",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.5",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.5/yaoxin-reader-1.15.5.apk",
+        "assetName": "yaoxin-reader-1.15.5.apk",
+        "sha256": "5f3b20b1196df4cfb9b684982d7b842d27c56164d96fcc73bbd176a61a500aa3",
         "sizeBytes": 3483579,
-        "publishedAt": "2026-12-02T12:03:18Z",
-        "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
+        "publishedAt": "2026-12-02T16:01:24Z",
+        "changelog": "閱讀器 1.15.5：修復啟動閃退（Ui.applySystemBars 時序問題），日夜雙模式 Atelier v3；書庫、下載、雲端與資料全部保留。",
         "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
       },
       "versions": [
+        {
+          "versionName": "1.15.5",
+          "versionCode": 59,
+          "tag": "reader-v1.15.5",
+          "releaseName": "瑤芯閱讀器 1.15.5",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.5",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.5/yaoxin-reader-1.15.5.apk",
+          "assetName": "yaoxin-reader-1.15.5.apk",
+          "sha256": "5f3b20b1196df4cfb9b684982d7b842d27c56164d96fcc73bbd176a61a500aa3",
+          "sizeBytes": 3483579,
+          "publishedAt": "2026-12-02T16:01:24Z",
+          "changelog": "閱讀器 1.15.5：修復啟動閃退（Ui.applySystemBars 時序問題），日夜雙模式 Atelier v3；書庫、下載、雲端與資料全部保留。",
+          "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
+        },
         {
           "versionName": "1.15.4",
           "versionCode": 58,
@@ -1460,5 +1474,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-02T16:01:18Z"
+  "generatedAt": "2026-12-02T16:01:28Z"
 }
