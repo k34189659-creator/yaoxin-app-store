@@ -7,20 +7,34 @@
       "packageName": "com.xiaojing.yaoxindownloader",
       "tagPrefix": "downloader",
       "latest": {
-        "versionName": "2.3.5-test",
-        "versionCode": 20,
-        "tag": "downloader-v2.3.5-test",
-        "releaseName": "瑤芯下載器 2.3.5-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/downloader-v2.3.5-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/downloader-v2.3.5-test/yaoxin-downloader-2.3.5-test.apk",
-        "assetName": "yaoxin-downloader-2.3.5-test.apk",
-        "sha256": "d04c2905d60a765df0a56d61369f91fa8f766bfd792bf54c2df3cb041f2a15e9",
-        "sizeBytes": 14282162,
-        "publishedAt": "2026-12-01T20:45:32Z",
-        "changelog": "下載器 2.3.5-test：從連結匯入圖片時支援 B 站一般公開影片（BV/av、b23.tv 分享文字、指定 p 分P），只取封面或指定分P截圖，不下載影片音訊；保留原有截圖／裁剪／佇列流程與權限。",
+        "versionName": "2.3.6-test",
+        "versionCode": 21,
+        "tag": "downloader-v2.3.6-test",
+        "releaseName": "瑤芯下載器 2.3.6-test",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/downloader-v2.3.6-test",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/downloader-v2.3.6-test/yaoxin-downloader-2.3.6-test.apk",
+        "assetName": "yaoxin-downloader-2.3.6-test.apk",
+        "sha256": "b7311f7bc121e5775e9caba5d1ca15e9ffeb3e097ca70f7c77d666bb2537bd52",
+        "sizeBytes": 14326466,
+        "publishedAt": "2026-12-02T11:57:39Z",
+        "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
         "signerSha256": "25612fdf24f8848075a1bed96dc53c0fe5a6e6e4897552ab3b4b7f94fd4a0e71"
       },
       "versions": [
+        {
+          "versionName": "2.3.6-test",
+          "versionCode": 21,
+          "tag": "downloader-v2.3.6-test",
+          "releaseName": "瑤芯下載器 2.3.6-test",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/downloader-v2.3.6-test",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/downloader-v2.3.6-test/yaoxin-downloader-2.3.6-test.apk",
+          "assetName": "yaoxin-downloader-2.3.6-test.apk",
+          "sha256": "b7311f7bc121e5775e9caba5d1ca15e9ffeb3e097ca70f7c77d666bb2537bd52",
+          "sizeBytes": 14326466,
+          "publishedAt": "2026-12-02T11:57:39Z",
+          "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
+          "signerSha256": "25612fdf24f8848075a1bed96dc53c0fe5a6e6e4897552ab3b4b7f94fd4a0e71"
+        },
         {
           "versionName": "2.3.5-test",
           "versionCode": 20,
@@ -1348,5 +1362,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-02T10:11:40Z"
+  "generatedAt": "2026-12-02T11:58:22Z"
 }
