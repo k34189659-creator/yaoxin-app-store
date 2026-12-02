@@ -867,20 +867,34 @@
       "packageName": "app.gacha7",
       "tagPrefix": "gacha",
       "latest": {
-        "versionName": "1.45.0-test",
-        "versionCode": 117,
-        "tag": "gacha-v1.45.0-test",
-        "releaseName": "瑤芯遊戲小助手 1.45.0-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/gacha-v1.45.0-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/gacha-v1.45.0-test/yaoxin-gacha-1.45.0-test.apk",
-        "assetName": "yaoxin-gacha-1.45.0-test.apk",
-        "sha256": "34455d9e0ab4fa7354dfb40c2be663e2b3f79992bddd920bb194f16a4f1eeafa",
-        "sizeBytes": 19016859,
-        "publishedAt": "2026-11-27T16:49:34Z",
-        "changelog": "V6 視覺系統全面套用；遊戲小助手介面與系列一致，保留原有頭像與角色素材。",
+        "versionName": "1.45.1",
+        "versionCode": 118,
+        "tag": "gacha-v1.45.1",
+        "releaseName": "瑤芯遊戲小助手 1.45.1",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/gacha-v1.45.1",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/gacha-v1.45.1/yaoxin-gacha-1.45.1.apk",
+        "assetName": "yaoxin-gacha-1.45.1.apk",
+        "sha256": "af87f0974c286dec3edf86faa38e9adf521b016dd94168b8d25cf7fc179ad5a3",
+        "sizeBytes": 19049623,
+        "publishedAt": "2026-12-02T12:01:53Z",
+        "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
         "signerSha256": "95b2bdfee08f8204d9b6a5af5896915a2ff74f103edfe4ebc11f4ea15da94c51"
       },
       "versions": [
+        {
+          "versionName": "1.45.1",
+          "versionCode": 118,
+          "tag": "gacha-v1.45.1",
+          "releaseName": "瑤芯遊戲小助手 1.45.1",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/gacha-v1.45.1",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/gacha-v1.45.1/yaoxin-gacha-1.45.1.apk",
+          "assetName": "yaoxin-gacha-1.45.1.apk",
+          "sha256": "af87f0974c286dec3edf86faa38e9adf521b016dd94168b8d25cf7fc179ad5a3",
+          "sizeBytes": 19049623,
+          "publishedAt": "2026-12-02T12:01:53Z",
+          "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
+          "signerSha256": "95b2bdfee08f8204d9b6a5af5896915a2ff74f103edfe4ebc11f4ea15da94c51"
+        },
         {
           "versionName": "1.45.0-test",
           "versionCode": 117,
@@ -1404,5 +1418,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-02T12:01:47Z"
+  "generatedAt": "2026-12-02T12:03:11Z"
 }
