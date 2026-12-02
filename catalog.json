@@ -1001,20 +1001,34 @@
       "packageName": "tw.dafeiyu.mangashelf",
       "tagPrefix": "reader",
       "latest": {
-        "versionName": "1.15.5",
-        "versionCode": 59,
-        "tag": "reader-v1.15.5",
-        "releaseName": "瑤芯閱讀器 1.15.5",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.5",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.5/yaoxin-reader-1.15.5.apk",
-        "assetName": "yaoxin-reader-1.15.5.apk",
-        "sha256": "5f3b20b1196df4cfb9b684982d7b842d27c56164d96fcc73bbd176a61a500aa3",
-        "sizeBytes": 3483579,
-        "publishedAt": "2026-12-02T16:01:24Z",
-        "changelog": "閱讀器 1.15.5：修復啟動閃退（Ui.applySystemBars 時序問題），日夜雙模式 Atelier v3；書庫、下載、雲端與資料全部保留。",
+        "versionName": "1.15.6",
+        "versionCode": 60,
+        "tag": "reader-v1.15.6",
+        "releaseName": "瑤芯閱讀器 1.15.6",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.6",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.6/yaoxin-reader-1.15.6.apk",
+        "assetName": "yaoxin-reader-1.15.6.apk",
+        "sha256": "344a3b5e22fe4c6d6358e00a1393d0c21965e91103ea451ce90e3da7955a7813",
+        "sizeBytes": 3491883,
+        "publishedAt": "2026-12-02T20:02:52Z",
+        "changelog": "閱讀器 1.15.6：Full Atelier v3 日夜介面（瓷光銀櫻／深梅星銀）；啟動與閱讀修正；書庫、下載、雲端功能與資料保留。",
         "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
       },
       "versions": [
+        {
+          "versionName": "1.15.6",
+          "versionCode": 60,
+          "tag": "reader-v1.15.6",
+          "releaseName": "瑤芯閱讀器 1.15.6",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/reader-v1.15.6",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/reader-v1.15.6/yaoxin-reader-1.15.6.apk",
+          "assetName": "yaoxin-reader-1.15.6.apk",
+          "sha256": "344a3b5e22fe4c6d6358e00a1393d0c21965e91103ea451ce90e3da7955a7813",
+          "sizeBytes": 3491883,
+          "publishedAt": "2026-12-02T20:02:52Z",
+          "changelog": "閱讀器 1.15.6：Full Atelier v3 日夜介面（瓷光銀櫻／深梅星銀）；啟動與閱讀修正；書庫、下載、雲端功能與資料保留。",
+          "signerSha256": "96ead52e78683f043fbfbd69ccffbaea97d77f39825b24649732e9ca1e7b450c"
+        },
         {
           "versionName": "1.15.5",
           "versionCode": 59,
@@ -1474,5 +1488,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-02T16:01:28Z"
+  "generatedAt": "2026-12-02T20:02:56Z"
 }
