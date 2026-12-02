@@ -1275,20 +1275,34 @@
       "packageName": "tw.dafeiyu.musicplayer",
       "tagPrefix": "musicplayer",
       "latest": {
-        "versionName": "0.12.2-test",
-        "versionCode": 19,
-        "tag": "musicplayer-v0.12.2-test",
-        "releaseName": "瑤芯音樂播放器 0.12.2-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/musicplayer-v0.12.2-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/musicplayer-v0.12.2-test/yaoxin-musicplayer-0.12.2-test.apk",
-        "assetName": "yaoxin-musicplayer-0.12.2-test.apk",
-        "sha256": "01d6d93bf989a64d6dba41cf950f2b8e8197173f9fe19e699aa0113276d72ef7",
-        "sizeBytes": 17949962,
-        "publishedAt": "2026-11-27T19:33:16Z",
-        "changelog": "版本基線更新；保留原音樂播放與分享入口。",
+        "versionName": "0.12.3",
+        "versionCode": 20,
+        "tag": "musicplayer-v0.12.3",
+        "releaseName": "瑤芯音樂播放器 0.12.3",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/musicplayer-v0.12.3",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/musicplayer-v0.12.3/yaoxin-musicplayer-0.12.3.apk",
+        "assetName": "yaoxin-musicplayer-0.12.3.apk",
+        "sha256": "4eb49ce4e2d9fef68f4a2d7d8ea14612a25f9853d652552dd04225319ba15919",
+        "sizeBytes": 17962526,
+        "publishedAt": "2026-12-02T12:03:37Z",
+        "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
         "signerSha256": "0a37817304d02a53b8b49c3777359a73021516d38187ca74bb546c0f7a77a5c9"
       },
       "versions": [
+        {
+          "versionName": "0.12.3",
+          "versionCode": 20,
+          "tag": "musicplayer-v0.12.3",
+          "releaseName": "瑤芯音樂播放器 0.12.3",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/musicplayer-v0.12.3",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/musicplayer-v0.12.3/yaoxin-musicplayer-0.12.3.apk",
+          "assetName": "yaoxin-musicplayer-0.12.3.apk",
+          "sha256": "4eb49ce4e2d9fef68f4a2d7d8ea14612a25f9853d652552dd04225319ba15919",
+          "sizeBytes": 17962526,
+          "publishedAt": "2026-12-02T12:03:37Z",
+          "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
+          "signerSha256": "0a37817304d02a53b8b49c3777359a73021516d38187ca74bb546c0f7a77a5c9"
+        },
         {
           "versionName": "0.12.2-test",
           "versionCode": 19,
@@ -1432,5 +1446,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-02T12:03:30Z"
+  "generatedAt": "2026-12-02T12:03:49Z"
 }
