@@ -753,20 +753,34 @@
       "packageName": "com.xiaojing.yaoxinnotebook",
       "tagPrefix": "yaoxinnotebook",
       "latest": {
-        "versionName": "2.5.8-test",
-        "versionCode": 19,
-        "tag": "yaoxinnotebook-v2.5.8-test",
-        "releaseName": "瑤芯的小本本 2.5.8-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/yaoxinnotebook-v2.5.8-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/yaoxinnotebook-v2.5.8-test/yaoxin-yaoxinnotebook-2.5.8-test.apk",
-        "assetName": "yaoxin-yaoxinnotebook-2.5.8-test.apk",
-        "sha256": "d391eb96d8c39efcff3a2dcc9ba13de121cb1e99be86eb9bf619581ab6874f05",
-        "sizeBytes": 13394851,
-        "publishedAt": "2026-12-02T10:11:25Z",
-        "changelog": "小本本 2.5.8：FullAtelier（全工坊）介面版。以 2.5.7 功能為基底換裝，原有記事／記帳／日曆資料與簽章不變；月曆格高自適應、備份合併匯入、本機救援機制保留。",
+        "versionName": "2.5.9-test",
+        "versionCode": 20,
+        "tag": "yaoxinnotebook-v2.5.9-test",
+        "releaseName": "瑤芯的小本本 2.5.9-test",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/yaoxinnotebook-v2.5.9-test",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/yaoxinnotebook-v2.5.9-test/yaoxin-yaoxinnotebook-2.5.9-test.apk",
+        "assetName": "yaoxin-yaoxinnotebook-2.5.9-test.apk",
+        "sha256": "c381186f9067913b195cbbb59b9fb7c0ecbea651dd38a91af4c70cab093bf1c2",
+        "sizeBytes": 13486722,
+        "publishedAt": "2026-12-16T22:58:44Z",
+        "changelog": "瑤芯的小本本 2.5.9-test：編輯衝突防護（其他入口改過或刪除時，儲存前阻擋並提示先複製草稿或明確捨棄）；備份／舊版升級與背景回收修正。",
         "signerSha256": "0356e1877e9c319bb4abf87bf7a165d61f7600c83bf1de1692ae1d5dd2b9ca21"
       },
       "versions": [
+        {
+          "versionName": "2.5.9-test",
+          "versionCode": 20,
+          "tag": "yaoxinnotebook-v2.5.9-test",
+          "releaseName": "瑤芯的小本本 2.5.9-test",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/yaoxinnotebook-v2.5.9-test",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/yaoxinnotebook-v2.5.9-test/yaoxin-yaoxinnotebook-2.5.9-test.apk",
+          "assetName": "yaoxin-yaoxinnotebook-2.5.9-test.apk",
+          "sha256": "c381186f9067913b195cbbb59b9fb7c0ecbea651dd38a91af4c70cab093bf1c2",
+          "sizeBytes": 13486722,
+          "publishedAt": "2026-12-16T22:58:44Z",
+          "changelog": "瑤芯的小本本 2.5.9-test：編輯衝突防護（其他入口改過或刪除時，儲存前阻擋並提示先複製草稿或明確捨棄）；備份／舊版升級與背景回收修正。",
+          "signerSha256": "0356e1877e9c319bb4abf87bf7a165d61f7600c83bf1de1692ae1d5dd2b9ca21"
+        },
         {
           "versionName": "2.5.8-test",
           "versionCode": 19,
@@ -937,20 +951,34 @@
       "packageName": "app.gacha7",
       "tagPrefix": "gacha",
       "latest": {
-        "versionName": "1.45.1",
-        "versionCode": 118,
-        "tag": "gacha-v1.45.1",
-        "releaseName": "瑤芯遊戲小助手 1.45.1",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/gacha-v1.45.1",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/gacha-v1.45.1/yaoxin-gacha-1.45.1.apk",
-        "assetName": "yaoxin-gacha-1.45.1.apk",
-        "sha256": "af87f0974c286dec3edf86faa38e9adf521b016dd94168b8d25cf7fc179ad5a3",
-        "sizeBytes": 19049623,
-        "publishedAt": "2026-12-02T12:01:53Z",
-        "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
+        "versionName": "1.45.3-test",
+        "versionCode": 120,
+        "tag": "gacha-v1.45.3-test",
+        "releaseName": "瑤芯遊戲小助手 1.45.3-test",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/gacha-v1.45.3-test",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/gacha-v1.45.3-test/yaoxin-gacha-1.45.3-test.apk",
+        "assetName": "yaoxin-gacha-1.45.3-test.apk",
+        "sha256": "9c2bc84de73ef37aa21b5447d5fb0b587c792a971f1524f88988e6a77798ae51",
+        "sizeBytes": 19230226,
+        "publishedAt": "2026-12-16T22:58:44Z",
+        "changelog": "瑤芯遊戲小助手 1.45.3-test：新增抽數、保底與自動辨池（本池與類型合計、六星墊抽、指定 UP、至少／未知下界）；多帳號備份、匯入衝突與交易合併修正。",
         "signerSha256": "95b2bdfee08f8204d9b6a5af5896915a2ff74f103edfe4ebc11f4ea15da94c51"
       },
       "versions": [
+        {
+          "versionName": "1.45.3-test",
+          "versionCode": 120,
+          "tag": "gacha-v1.45.3-test",
+          "releaseName": "瑤芯遊戲小助手 1.45.3-test",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/gacha-v1.45.3-test",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/gacha-v1.45.3-test/yaoxin-gacha-1.45.3-test.apk",
+          "assetName": "yaoxin-gacha-1.45.3-test.apk",
+          "sha256": "9c2bc84de73ef37aa21b5447d5fb0b587c792a971f1524f88988e6a77798ae51",
+          "sizeBytes": 19230226,
+          "publishedAt": "2026-12-16T22:58:44Z",
+          "changelog": "瑤芯遊戲小助手 1.45.3-test：新增抽數、保底與自動辨池（本池與類型合計、六星墊抽、指定 UP、至少／未知下界）；多帳號備份、匯入衝突與交易合併修正。",
+          "signerSha256": "95b2bdfee08f8204d9b6a5af5896915a2ff74f103edfe4ebc11f4ea15da94c51"
+        },
         {
           "versionName": "1.45.1",
           "versionCode": 118,
@@ -1572,5 +1600,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-16T19:58:26Z"
+  "generatedAt": "2026-12-16T22:58:44Z"
 }
