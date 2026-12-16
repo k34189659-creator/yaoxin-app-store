@@ -233,20 +233,34 @@
       "packageName": "tw.dafeiyu.store",
       "tagPrefix": "store",
       "latest": {
-        "versionName": "1.5.2-test",
-        "versionCode": 26,
-        "tag": "store-v1.5.2-test",
-        "releaseName": "瑤芯應用商店 1.5.2-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/store-v1.5.2-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/store-v1.5.2-test/yaoxin-store-1.5.2-test.apk",
-        "assetName": "yaoxin-store-1.5.2-test.apk",
-        "sha256": "c9c44a861821834955ec2aa8b3c84692b8c2fb50900d39873e8c73522b283f6a",
-        "sizeBytes": 12234294,
-        "publishedAt": "2026-12-02T16:01:12Z",
-        "changelog": "商店 1.5.2（r2）：Full Atelier v3 重新套用與介面修正；catalog/下載/安裝/自我更新等功能與資料保留。",
+        "versionName": "1.5.3",
+        "versionCode": 27,
+        "tag": "store-v1.5.3",
+        "releaseName": "瑤芯應用商店 1.5.3",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/store-v1.5.3",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/store-v1.5.3/yaoxin-store-1.5.3.apk",
+        "assetName": "yaoxin-store-1.5.3.apk",
+        "sha256": "b1a5f0e31ac9fa72f3f25440325d34bbf9135e41e5b878b45285a86407f0cf6d",
+        "sizeBytes": 13067336,
+        "publishedAt": "2026-12-16T19:58:26Z",
+        "changelog": "瑤芯應用商店 1.5.3：Atelier v3 雙主題改版（瓷光銀櫻／深梅星銀）；以 Codex 審查過的 1.5.3／27 源碼建置，版本較 1.5.2-test（26）遞增。",
         "signerSha256": "5014318082dcddcb49c9854eb48c87f0d41708c08c5735e885b27b6ef6a06d93"
       },
       "versions": [
+        {
+          "versionName": "1.5.3",
+          "versionCode": 27,
+          "tag": "store-v1.5.3",
+          "releaseName": "瑤芯應用商店 1.5.3",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/store-v1.5.3",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/store-v1.5.3/yaoxin-store-1.5.3.apk",
+          "assetName": "yaoxin-store-1.5.3.apk",
+          "sha256": "b1a5f0e31ac9fa72f3f25440325d34bbf9135e41e5b878b45285a86407f0cf6d",
+          "sizeBytes": 13067336,
+          "publishedAt": "2026-12-16T19:58:26Z",
+          "changelog": "瑤芯應用商店 1.5.3：Atelier v3 雙主題改版（瓷光銀櫻／深梅星銀）；以 Codex 審查過的 1.5.3／27 源碼建置，版本較 1.5.2-test（26）遞增。",
+          "signerSha256": "5014318082dcddcb49c9854eb48c87f0d41708c08c5735e885b27b6ef6a06d93"
+        },
         {
           "versionName": "1.5.2-test",
           "versionCode": 26,
@@ -1558,5 +1572,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-16T15:12:43Z"
+  "generatedAt": "2026-12-16T19:58:26Z"
 }
