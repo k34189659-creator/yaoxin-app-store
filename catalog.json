@@ -437,20 +437,34 @@
       "packageName": "tw.dafeiyu.filemanager",
       "tagPrefix": "filemanager",
       "latest": {
-        "versionName": "0.38.1-test",
-        "versionCode": 89,
-        "tag": "filemanager-v0.38.1-test",
-        "releaseName": "瑤芯檔案管理器 0.38.1-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/filemanager-v0.38.1-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/filemanager-v0.38.1-test/yaoxin-filemanager-0.38.1-test.apk",
-        "assetName": "yaoxin-filemanager-0.38.1-test.apk",
-        "sha256": "5cf3b1c99c1ed142df2182cb009428bf6f9d770c7a76771bbac82aadb6ae0145",
-        "sizeBytes": 15299181,
-        "publishedAt": "2026-12-02T12:00:46Z",
-        "changelog": "FullAtelier v3 全介面改版（瓷光銀櫻／深梅星銀日夜雙模式）；原有功能、資料格式與簽章保留。",
+        "versionName": "0.38.2-test",
+        "versionCode": 90,
+        "tag": "filemanager-v0.38.2-test",
+        "releaseName": "瑤芯檔案管理器 0.38.2-test",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/filemanager-v0.38.2-test",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/filemanager-v0.38.2-test/yaoxin-filemanager-0.38.2-test.apk",
+        "assetName": "yaoxin-filemanager-0.38.2-test.apk",
+        "sha256": "7ce59f742bca9e3384285dab336ccb25e4c7f1dd7f2fcb41f3558c2cad522192",
+        "sizeBytes": 21822627,
+        "publishedAt": "2026-12-16T15:12:04Z",
+        "changelog": "瑤芯系列修訂版更新",
         "signerSha256": "d6770669fefc80a3102de268a726ed672198794354508a67ce87a8e2b5934f48"
       },
       "versions": [
+        {
+          "versionName": "0.38.2-test",
+          "versionCode": 90,
+          "tag": "filemanager-v0.38.2-test",
+          "releaseName": "瑤芯檔案管理器 0.38.2-test",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/filemanager-v0.38.2-test",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/filemanager-v0.38.2-test/yaoxin-filemanager-0.38.2-test.apk",
+          "assetName": "yaoxin-filemanager-0.38.2-test.apk",
+          "sha256": "7ce59f742bca9e3384285dab336ccb25e4c7f1dd7f2fcb41f3558c2cad522192",
+          "sizeBytes": 21822627,
+          "publishedAt": "2026-12-16T15:12:04Z",
+          "changelog": "瑤芯系列修訂版更新",
+          "signerSha256": "d6770669fefc80a3102de268a726ed672198794354508a67ce87a8e2b5934f48"
+        },
         {
           "versionName": "0.38.1-test",
           "versionCode": 89,
@@ -1502,5 +1516,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-16T15:11:59Z"
+  "generatedAt": "2026-12-16T15:12:11Z"
 }
