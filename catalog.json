@@ -951,20 +951,34 @@
       "packageName": "app.gacha7",
       "tagPrefix": "gacha",
       "latest": {
-        "versionName": "1.45.3-test",
-        "versionCode": 120,
-        "tag": "gacha-v1.45.3-test",
-        "releaseName": "瑤芯遊戲小助手 1.45.3-test",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/gacha-v1.45.3-test",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/gacha-v1.45.3-test/yaoxin-gacha-1.45.3-test.apk",
-        "assetName": "yaoxin-gacha-1.45.3-test.apk",
-        "sha256": "9c2bc84de73ef37aa21b5447d5fb0b587c792a971f1524f88988e6a77798ae51",
+        "versionName": "1.45.4-test",
+        "versionCode": 121,
+        "tag": "gacha-v1.45.4-test",
+        "releaseName": "瑤芯遊戲小助手 1.45.4-test",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/gacha-v1.45.4-test",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/gacha-v1.45.4-test/yaoxin-gacha-1.45.4-test.apk",
+        "assetName": "yaoxin-gacha-1.45.4-test.apk",
+        "sha256": "68af2293f7c17f024e1a65f3c9b08487c45b9d5e312778145134533b9297848d",
         "sizeBytes": 19230226,
-        "publishedAt": "2026-12-16T22:58:44Z",
-        "changelog": "瑤芯遊戲小助手 1.45.3-test：新增抽數、保底與自動辨池（本池與類型合計、六星墊抽、指定 UP、至少／未知下界）；多帳號備份、匯入衝突與交易合併修正。",
+        "publishedAt": "2026-12-17T18:14:49Z",
+        "changelog": "- 首頁改為同一類型的全部出貨，最新顯示在最上方；點「明細」看類型總計，點頭像或長條看該筆對應的六星、指定 UP 與獎勵資料。期別代碼保留在程式內作隔離計算，移除池 ID 選單；卡池時程仍可從遊戲頁打開。\n- 保底分組修正：標準尋訪與已辨認的定向甄選共用六星累積，中堅尋訪另計；限定換期各自計數。終末地特許、重構、基礎、武庫及重構申領分開；重構幹員的一般六星跨期接續。各期獨立的類型仍合併顯示歷史，但不會跨期加總墊抽；多個獨立期別時點該筆長條看對應進度。\n- 長條顯示匯入紀錄內的間隔；武器按件數、申領按完整批次；「歪」只在有非 UP 證據時出現，「≥」代表可能缺頭，「約」代表有不確定因素；普通抽數與指定 UP 的保證分開。\n- 舊資料修正：台服舊紀錄若資料庫記為六星、原始值為 5、又沒有星級起算標記，先前會被當成未知星級而從六星列表消失；此版恢復顯示並加「待核」，列入本地估算但不宣稱精確保底。若資料庫本來沒有保存該列或無法辨別星級，不會補造六星。\n- 維持 `app.gacha7`、原資料庫與權限，未改其他遊戲統計入口。",
         "signerSha256": "95b2bdfee08f8204d9b6a5af5896915a2ff74f103edfe4ebc11f4ea15da94c51"
       },
       "versions": [
+        {
+          "versionName": "1.45.4-test",
+          "versionCode": 121,
+          "tag": "gacha-v1.45.4-test",
+          "releaseName": "瑤芯遊戲小助手 1.45.4-test",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/gacha-v1.45.4-test",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/gacha-v1.45.4-test/yaoxin-gacha-1.45.4-test.apk",
+          "assetName": "yaoxin-gacha-1.45.4-test.apk",
+          "sha256": "68af2293f7c17f024e1a65f3c9b08487c45b9d5e312778145134533b9297848d",
+          "sizeBytes": 19230226,
+          "publishedAt": "2026-12-17T18:14:49Z",
+          "changelog": "- 首頁改為同一類型的全部出貨，最新顯示在最上方；點「明細」看類型總計，點頭像或長條看該筆對應的六星、指定 UP 與獎勵資料。期別代碼保留在程式內作隔離計算，移除池 ID 選單；卡池時程仍可從遊戲頁打開。\n- 保底分組修正：標準尋訪與已辨認的定向甄選共用六星累積，中堅尋訪另計；限定換期各自計數。終末地特許、重構、基礎、武庫及重構申領分開；重構幹員的一般六星跨期接續。各期獨立的類型仍合併顯示歷史，但不會跨期加總墊抽；多個獨立期別時點該筆長條看對應進度。\n- 長條顯示匯入紀錄內的間隔；武器按件數、申領按完整批次；「歪」只在有非 UP 證據時出現，「≥」代表可能缺頭，「約」代表有不確定因素；普通抽數與指定 UP 的保證分開。\n- 舊資料修正：台服舊紀錄若資料庫記為六星、原始值為 5、又沒有星級起算標記，先前會被當成未知星級而從六星列表消失；此版恢復顯示並加「待核」，列入本地估算但不宣稱精確保底。若資料庫本來沒有保存該列或無法辨別星級，不會補造六星。\n- 維持 `app.gacha7`、原資料庫與權限，未改其他遊戲統計入口。",
+          "signerSha256": "95b2bdfee08f8204d9b6a5af5896915a2ff74f103edfe4ebc11f4ea15da94c51"
+        },
         {
           "versionName": "1.45.3-test",
           "versionCode": 120,
@@ -1600,5 +1614,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-16T22:58:44Z"
+  "generatedAt": "2026-12-17T18:15:20Z"
 }
