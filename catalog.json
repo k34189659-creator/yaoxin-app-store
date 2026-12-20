@@ -1576,7 +1576,43 @@
           "signerSha256": "0a37817304d02a53b8b49c3777359a73021516d38187ca74bb546c0f7a77a5c9"
         }
       ]
+    },
+    {
+      "id": "io.github.k34189659creator.dragonvillage.dsbot",
+      "name": "龍龍村",
+      "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
+      "tagPrefix": "dragonvillage",
+      "latest": {
+        "versionName": "0.4.14",
+        "versionCode": 401499,
+        "tag": "dragonvillage-v0.4.14",
+        "releaseName": "龍龍村 0.4.14",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.14",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.14/yaoxin-dragonvillage-0.4.14.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.14.apk",
+        "sha256": "457304423a98ae2d481eea371c1750c2602620432bb8a156f2187fcad0205678",
+        "sizeBytes": 62305219,
+        "publishedAt": "2026-12-20T16:53:10Z",
+        "changelog": "龍龍村手機版 0.4.14：更新應用頭像為龍龍村圖示；包含新版手機版介面、外部引擎陣營設定頁與相關行動版更新。",
+        "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+      },
+      "versions": [
+        {
+          "versionName": "0.4.14",
+          "versionCode": 401499,
+          "tag": "dragonvillage-v0.4.14",
+          "releaseName": "龍龍村 0.4.14",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.14",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.14/yaoxin-dragonvillage-0.4.14.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.14.apk",
+          "sha256": "457304423a98ae2d481eea371c1750c2602620432bb8a156f2187fcad0205678",
+          "sizeBytes": 62305219,
+          "publishedAt": "2026-12-20T16:53:10Z",
+          "changelog": "龍龍村手機版 0.4.14：更新應用頭像為龍龍村圖示；包含新版手機版介面、外部引擎陣營設定頁與相關行動版更新。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-19T19:13:37Z"
+  "generatedAt": "2026-12-20T16:54:24Z"
 }
