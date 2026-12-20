@@ -30,6 +30,10 @@
     "tw.dafeiyu.mangatranslator": {
       "name": "瑤芯漫畫翻譯",
       "tagPrefix": "manga"
+    },
+    "io.github.k34189659creator.dragonvillage.dsbot": {
+      "name": "龍龍村",
+      "tagPrefix": "dragonvillage"
     }
   }
 }

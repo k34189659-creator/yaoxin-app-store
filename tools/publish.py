@@ -7,6 +7,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -52,6 +53,18 @@ def run(cmd: list[str]) -> str:
     return result.stdout
 
 
+def _tool(name: str) -> str:
+    """Resolve a CLI tool, including the .bat wrappers shipped with Android build-tools on Windows."""
+    found = shutil.which(name)
+    if found:
+        return found
+    if os.name == "nt":
+        found = shutil.which(f"{name}.bat")
+        if found:
+            return found
+    return name
+
+
 def aapt2_path() -> str:
     override = os.environ.get("AAPT2")
     if override:
@@ -70,14 +83,14 @@ def _apk_signer_sha256(path: Path) -> str | None:
     """讀出 APK 簽章憑證的 SHA-256（相容新舊 apksigner 輸出，失敗時退回 keytool）。"""
     digest_re = re.compile(r"(?i)SHA-?256\s*digest:\s*([0-9a-f]{64})")
     try:
-        out = run(["apksigner", "verify", "--print-certs", str(path)])
+        out = run([_tool("apksigner"), "verify", "--print-certs", str(path)])
         m = digest_re.search(out)
         if m:
             return m.group(1).lower()
     except PublishError:
         pass
     try:
-        out = run(["keytool", "-printcert", "-jarfile", str(path)])
+        out = run([_tool("keytool"), "-printcert", "-jarfile", str(path)])
         m = re.search(r"(?i)SHA256:\s*([0-9A-F:]{95})", out)
         if m:
             return m.group(1).replace(":", "").lower()
