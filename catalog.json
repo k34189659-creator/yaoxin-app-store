@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.16",
-        "versionCode": 401699,
-        "tag": "dragonvillage-v0.4.16",
-        "releaseName": "龍龍村 0.4.16",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.16",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.16/yaoxin-dragonvillage-0.4.16.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.16.apk",
-        "sha256": "eb79e13a761e894ebc79b11eaa7885f9e45551a14a4d49cb2cb604971ca8e1ae",
-        "sizeBytes": 62450036,
-        "publishedAt": "2026-12-21T12:25:56Z",
-        "changelog": "龍龍村手機版 0.4.16：更新應用頭像；手機連接電腦同一個村子、住民記憶與背景審閱進度、22 位住民立體頭像與專屬色票及行動版修正。",
+        "versionName": "0.4.17",
+        "versionCode": 401799,
+        "tag": "dragonvillage-v0.4.17",
+        "releaseName": "龍龍村 0.4.17",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.17",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.17/yaoxin-dragonvillage-0.4.17.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.17.apk",
+        "sha256": "8afaec9be9315dab05cc2a035cde0ced117a4679bd5e87ea7ac0a3ad778311e9",
+        "sizeBytes": 62915808,
+        "publishedAt": "2026-12-21T22:15:19Z",
+        "changelog": "龍龍村手機版 0.4.17：修正 Android 15/16 公共大廳底部安全邊距與頂欄重新整理按鈕裁切；同步 6 大域設定分區、全員主 Bot、批次權限與村莊功能、陣營統一帳號／API 管理與 ASMS 審閱設定（支援暫停／換模／專屬審閱 API）；統一繁體中文用字（提交 81caba9a）。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.17",
+          "versionCode": 401799,
+          "tag": "dragonvillage-v0.4.17",
+          "releaseName": "龍龍村 0.4.17",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.17",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.17/yaoxin-dragonvillage-0.4.17.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.17.apk",
+          "sha256": "8afaec9be9315dab05cc2a035cde0ced117a4679bd5e87ea7ac0a3ad778311e9",
+          "sizeBytes": 62915808,
+          "publishedAt": "2026-12-21T22:15:19Z",
+          "changelog": "龍龍村手機版 0.4.17：修正 Android 15/16 公共大廳底部安全邊距與頂欄重新整理按鈕裁切；同步 6 大域設定分區、全員主 Bot、批次權限與村莊功能、陣營統一帳號／API 管理與 ASMS 審閱設定（支援暫停／換模／專屬審閱 API）；統一繁體中文用字（提交 81caba9a）。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.16",
           "versionCode": 401699,
@@ -1642,5 +1656,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-21T12:27:38Z"
+  "generatedAt": "2026-12-21T22:16:34Z"
 }
