@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.15",
-        "versionCode": 401599,
-        "tag": "dragonvillage-v0.4.15",
-        "releaseName": "龍龍村 0.4.15",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.15",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.15/yaoxin-dragonvillage-0.4.15.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.15.apk",
-        "sha256": "5b1af9f88fd1e2357856f5b6b253af22bcde09b3f8906fef8655d25fbd127e7e",
-        "sizeBytes": 62343632,
-        "publishedAt": "2026-12-20T21:08:09Z",
-        "changelog": "龍龍村手機版 0.4.15：更新應用頭像與手機版介面，包含外部引擎陣營設定等最新修正。",
+        "versionName": "0.4.16",
+        "versionCode": 401699,
+        "tag": "dragonvillage-v0.4.16",
+        "releaseName": "龍龍村 0.4.16",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.16",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.16/yaoxin-dragonvillage-0.4.16.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.16.apk",
+        "sha256": "eb79e13a761e894ebc79b11eaa7885f9e45551a14a4d49cb2cb604971ca8e1ae",
+        "sizeBytes": 62450036,
+        "publishedAt": "2026-12-21T12:25:56Z",
+        "changelog": "龍龍村手機版 0.4.16：更新應用頭像；手機連接電腦同一個村子、住民記憶與背景審閱進度、22 位住民立體頭像與專屬色票及行動版修正。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.16",
+          "versionCode": 401699,
+          "tag": "dragonvillage-v0.4.16",
+          "releaseName": "龍龍村 0.4.16",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.16",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.16/yaoxin-dragonvillage-0.4.16.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.16.apk",
+          "sha256": "eb79e13a761e894ebc79b11eaa7885f9e45551a14a4d49cb2cb604971ca8e1ae",
+          "sizeBytes": 62450036,
+          "publishedAt": "2026-12-21T12:25:56Z",
+          "changelog": "龍龍村手機版 0.4.16：更新應用頭像；手機連接電腦同一個村子、住民記憶與背景審閱進度、22 位住民立體頭像與專屬色票及行動版修正。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.15",
           "versionCode": 401599,
@@ -1628,5 +1642,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-20T21:09:39Z"
+  "generatedAt": "2026-12-21T12:27:38Z"
 }
