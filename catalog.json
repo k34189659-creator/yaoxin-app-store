@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.24",
-        "versionCode": 402499,
-        "tag": "dragonvillage-v0.4.24",
-        "releaseName": "龍龍村 0.4.24",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.24",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.24/yaoxin-dragonvillage-0.4.24.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.24.apk",
-        "sha256": "8880c18bf99d929f1c2cbb00f0d8cc529b7358567acac87501474c54c910ce3b",
-        "sizeBytes": 64721859,
-        "publishedAt": "2026-12-22T13:19:44Z",
-        "changelog": "### 龍龍村 0.4.24\n\n- 修正 Android 手機版滑動手勢被訊息攔截的問題：對話氣泡、程式碼、表格預覽、卡片、公共大廳與村莊共用區停用內聯 `selectable` 攔截，右滑開啟左側 Bot 列表更順手；長按訊息仍可一鍵「複製」或進入「選擇文字」視窗自由選取，iOS 原生行為不變。\n- 強化左側抽屜滑動靈敏度與單手起始範圍，並維持左側系統返回手勢安全邊界。\n- 修正從 Bot 進入大型居民記憶時導致斷線的問題：搭配電腦端背景執行緒讀取與 4MB 回應防護，避免事件迴圈凍結與連線中斷。\n- 優化 ASMS 審閱進度顯示：全部審閱完成時清楚標示「已完成（N/N）」並區分各狀態人數，避免誤判。\n- 同步補齊四大陣營住民的 ASMS 記憶系統指引與維護手冊。",
+        "versionName": "0.4.25",
+        "versionCode": 402599,
+        "tag": "dragonvillage-v0.4.25",
+        "releaseName": "龍龍村 0.4.25",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.25",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.25/yaoxin-dragonvillage-0.4.25.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.25.apk",
+        "sha256": "0a4183ce8365c8091b64ad5c7e00510cf55954280423ed31625f7c810e883349",
+        "sizeBytes": 64725955,
+        "publishedAt": "2026-12-22T14:58:10Z",
+        "changelog": "- **新增手機端「插話 (Steer)」**：Bot 執行回合中輸入文字或附件時，輸入框旁新增「插話」按鈕（直接以 `mode: 'steer'` 插話，一般送出按鈕維持排隊）；並於輸入卡頂部顯示排隊訊息列，支援一鍵「插話傳送」（呼叫 `bot-steer-queue`）。\n- **同步偏好設定**：手機端傳送行為現在完整支援電腦端「執行中按 Enter」的 `插話 / 排隊` 設定。\n- **修復重連重複載入問題**：同次主機啟動且 revision 未變更時，重連不再觸發整份 `since: -1` 全量重建與重複狀態輪詢，也不再造成畫面閃爍或捲動跳動；同時保留停機重啟與低 revision 回滾的完整安全重建。\n- **架構與相容性**：全數通過 `architecture-guard`、TypeScript 型別檢查與 665 項手機端單元測試，並維持官方 龍龍村 圖示與 `v1+v2+v3` 16KB 簽章。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.25",
+          "versionCode": 402599,
+          "tag": "dragonvillage-v0.4.25",
+          "releaseName": "龍龍村 0.4.25",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.25",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.25/yaoxin-dragonvillage-0.4.25.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.25.apk",
+          "sha256": "0a4183ce8365c8091b64ad5c7e00510cf55954280423ed31625f7c810e883349",
+          "sizeBytes": 64725955,
+          "publishedAt": "2026-12-22T14:58:10Z",
+          "changelog": "- **新增手機端「插話 (Steer)」**：Bot 執行回合中輸入文字或附件時，輸入框旁新增「插話」按鈕（直接以 `mode: 'steer'` 插話，一般送出按鈕維持排隊）；並於輸入卡頂部顯示排隊訊息列，支援一鍵「插話傳送」（呼叫 `bot-steer-queue`）。\n- **同步偏好設定**：手機端傳送行為現在完整支援電腦端「執行中按 Enter」的 `插話 / 排隊` 設定。\n- **修復重連重複載入問題**：同次主機啟動且 revision 未變更時，重連不再觸發整份 `since: -1` 全量重建與重複狀態輪詢，也不再造成畫面閃爍或捲動跳動；同時保留停機重啟與低 revision 回滾的完整安全重建。\n- **架構與相容性**：全數通過 `architecture-guard`、TypeScript 型別檢查與 665 項手機端單元測試，並維持官方 龍龍村 圖示與 `v1+v2+v3` 16KB 簽章。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.24",
           "versionCode": 402499,
@@ -1754,5 +1768,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-22T13:21:51Z"
+  "generatedAt": "2026-12-22T15:00:28Z"
 }
