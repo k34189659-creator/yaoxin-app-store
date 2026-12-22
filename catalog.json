@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.21",
-        "versionCode": 402199,
-        "tag": "dragonvillage-v0.4.21",
-        "releaseName": "龍龍村 0.4.21",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.21",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.21/yaoxin-dragonvillage-0.4.21.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.21.apk",
-        "sha256": "8da708a4501cac5408c8b21a80e0e27cde66b22e44356aec8cd3dd926ddf3c2b",
-        "sizeBytes": 64660419,
-        "publishedAt": "2026-12-22T03:06:03Z",
-        "changelog": "版本 0.4.21（versionCode 402199）",
+        "versionName": "0.4.22",
+        "versionCode": 402299,
+        "tag": "dragonvillage-v0.4.22",
+        "releaseName": "龍龍村 0.4.22",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.22",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.22/yaoxin-dragonvillage-0.4.22.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.22.apk",
+        "sha256": "e2f9e2067ca79cf54b99c9b209cd5eb6f158ca84aa9a8a15883a99626c3115b3",
+        "sizeBytes": 64689091,
+        "publishedAt": "2026-12-22T03:40:15Z",
+        "changelog": "版本 0.4.22（versionCode 402299）",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.22",
+          "versionCode": 402299,
+          "tag": "dragonvillage-v0.4.22",
+          "releaseName": "龍龍村 0.4.22",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.22",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.22/yaoxin-dragonvillage-0.4.22.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.22.apk",
+          "sha256": "e2f9e2067ca79cf54b99c9b209cd5eb6f158ca84aa9a8a15883a99626c3115b3",
+          "sizeBytes": 64689091,
+          "publishedAt": "2026-12-22T03:40:15Z",
+          "changelog": "版本 0.4.22（versionCode 402299）",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.21",
           "versionCode": 402199,
@@ -1712,5 +1726,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-22T03:12:20Z"
+  "generatedAt": "2026-12-22T03:42:19Z"
 }
