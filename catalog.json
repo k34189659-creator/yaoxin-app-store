@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.19",
-        "versionCode": 401999,
-        "tag": "dragonvillage-v0.4.19",
-        "releaseName": "龍龍村 0.4.19",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.19",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.19/yaoxin-dragonvillage-0.4.19.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.19.apk",
-        "sha256": "60950495191fd2cebb0289691bacdb37a3df2354b53c36a9c29738c66edcb070",
-        "sizeBytes": 64644035,
-        "publishedAt": "2026-12-22T00:37:27Z",
-        "changelog": "- 聊天自動捲動到最新回覆：鍵盤開著時不再需要收鍵盤或手動往下滑，並保留往上翻舊訊息時的回底按鈕\n- 聊天內直覺換模型（DSH Go 風格）：將換模型搬進聊天輸入列，拆成「訂閱」與「API」分頁並只顯示已登入／已設定項目，同陣營複數帳號可手動選擇額度來源\n- 聊天即時額度與 Bot 頭像詳情升級：輸入列常駐不擋字即時額度膠囊；點開 Bot 頭像即可查看上下文用量、Token 統計與額度明細\n- 系統 API 金鑰池與審閱升級：API 金鑰與陣營解耦並自動列出可選模型，ASMS 審閱只列已設定來源下拉選取，訂閱審閱鎖定同陣營合規使用\n- 批量權限移除手動技能掛載清單，改由每位 Bot 自主檢視與開關技能／能力包\n- 保留正式粉龍圖示與 16KB 對齊簽章，支援由 `0.4.18` 一鍵覆蓋升級",
+        "versionName": "0.4.20",
+        "versionCode": 402099,
+        "tag": "dragonvillage-v0.4.20",
+        "releaseName": "龍龍村 0.4.20",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.20",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.20/yaoxin-dragonvillage-0.4.20.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.20.apk",
+        "sha256": "3fe090165921bd961a61ecf9b494a03d17863ba7922b8b6b63d22b5ef77e4257",
+        "sizeBytes": 64652227,
+        "publishedAt": "2026-12-22T01:17:40Z",
+        "changelog": "- 新增獨立「權限」設定分類：整合「批量權限」、「審批模型」與全域「電腦操控」總開關，集中管理不再散落各處\n- 設定介面全面精簡與預設全程 ASMS 記憶：移除衝突的舊版原生記憶、Agent 預設、舊式單 Bot API 與手動能力掛載，村莊功能開關不再提供 ASMS 關閉選項\n- 陣營帳號顯示與密鑰管理精簡：登入後自動隱藏多餘的未登入佔位帳號（保留單一乾淨入口）；密鑰頁面移除重複的 GITHUB_TOKEN 列\n- 用量統計顯示最佳化：將舊版 `@bot-*` 原始通道標籤自動轉為易讀陣營名稱（Antigravity、Codex CLI、Claude Code 等）\n- 延續並整合 0.4.19 核心體驗：統一系統 API 金鑰池與模型自動拉取、同陣營多帳號手動切換與合規審閱鎖、DSH-Go 風格「訂閱／API」分頁模型選單、聊天內即時額度膠囊、Bot 頭像上下文視窗與 Token 用量明細、聊天隨鍵盤自動捲動不擋訊息\n- 保留正式粉龍圖示與 16KB 對齊簽章，支援由 `0.4.19` 一鍵覆蓋升級",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.20",
+          "versionCode": 402099,
+          "tag": "dragonvillage-v0.4.20",
+          "releaseName": "龍龍村 0.4.20",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.20",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.20/yaoxin-dragonvillage-0.4.20.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.20.apk",
+          "sha256": "3fe090165921bd961a61ecf9b494a03d17863ba7922b8b6b63d22b5ef77e4257",
+          "sizeBytes": 64652227,
+          "publishedAt": "2026-12-22T01:17:40Z",
+          "changelog": "- 新增獨立「權限」設定分類：整合「批量權限」、「審批模型」與全域「電腦操控」總開關，集中管理不再散落各處\n- 設定介面全面精簡與預設全程 ASMS 記憶：移除衝突的舊版原生記憶、Agent 預設、舊式單 Bot API 與手動能力掛載，村莊功能開關不再提供 ASMS 關閉選項\n- 陣營帳號顯示與密鑰管理精簡：登入後自動隱藏多餘的未登入佔位帳號（保留單一乾淨入口）；密鑰頁面移除重複的 GITHUB_TOKEN 列\n- 用量統計顯示最佳化：將舊版 `@bot-*` 原始通道標籤自動轉為易讀陣營名稱（Antigravity、Codex CLI、Claude Code 等）\n- 延續並整合 0.4.19 核心體驗：統一系統 API 金鑰池與模型自動拉取、同陣營多帳號手動切換與合規審閱鎖、DSH-Go 風格「訂閱／API」分頁模型選單、聊天內即時額度膠囊、Bot 頭像上下文視窗與 Token 用量明細、聊天隨鍵盤自動捲動不擋訊息\n- 保留正式粉龍圖示與 16KB 對齊簽章，支援由 `0.4.19` 一鍵覆蓋升級",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.19",
           "versionCode": 401999,
@@ -1684,5 +1698,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-22T00:38:59Z"
+  "generatedAt": "2026-12-22T01:20:35Z"
 }
