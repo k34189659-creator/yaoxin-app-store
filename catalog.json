@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.22",
-        "versionCode": 402299,
-        "tag": "dragonvillage-v0.4.22",
-        "releaseName": "龍龍村 0.4.22",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.22",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.22/yaoxin-dragonvillage-0.4.22.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.22.apk",
-        "sha256": "e2f9e2067ca79cf54b99c9b209cd5eb6f158ca84aa9a8a15883a99626c3115b3",
-        "sizeBytes": 64689091,
-        "publishedAt": "2026-12-22T03:40:15Z",
-        "changelog": "版本 0.4.22（versionCode 402299）",
+        "versionName": "0.4.23",
+        "versionCode": 402399,
+        "tag": "dragonvillage-v0.4.23",
+        "releaseName": "龍龍村 0.4.23",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.23",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.23/yaoxin-dragonvillage-0.4.23.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.23.apk",
+        "sha256": "283e38308208997220267e719aecb3172fedfdbf91a6ccd481bb58c109c1541e",
+        "sizeBytes": 64713667,
+        "publishedAt": "2026-12-22T11:32:11Z",
+        "changelog": "### 龍龍村 0.4.23\n\n- **手機端訂閱帳號互動登入與新增**：陣營統一認證新增「建立並登入」流程，並支援直接在手機上開啟官方授權頁面、複製連結／裝置碼、貼上授權碼提交、登出與取消；完整支援 `AppState` 切換背景暫停與回前景自動輪詢，遇到短暫斷線保留授權碼輸入並提供「檢查狀態」按鈕，不再意外取消進行中的登入。\n- **支援 Team / Enterprise 與舊版帳號清理**：補齊 Team / Enterprise / Business / Google Workspace 方案顯示與組織工作區選取提示；手機與桌面端皆可移除已登入或預設中的舊版 `@bot-*` 個人帳號，並自動切回陣營預設通道。\n- **修復 Android 切換應用重連問題**：強化背景待機寬限（`180s`）、休眠喚醒探測重置與直連心跳（`75s`），減少切去瀏覽器授權或聊天軟體再切回時的無謂斷線重連。\n- **手機端全面健檢與介面修正**：移除舊版單 Bot 帳號設定殘留、修正 `ASMS` 入口與 `Model` 彈窗在 Android 狀態列與鍵盤下的版面裁切，補齊繁體中文日期「週」與多處缺漏翻譯。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.23",
+          "versionCode": 402399,
+          "tag": "dragonvillage-v0.4.23",
+          "releaseName": "龍龍村 0.4.23",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.23",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.23/yaoxin-dragonvillage-0.4.23.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.23.apk",
+          "sha256": "283e38308208997220267e719aecb3172fedfdbf91a6ccd481bb58c109c1541e",
+          "sizeBytes": 64713667,
+          "publishedAt": "2026-12-22T11:32:11Z",
+          "changelog": "### 龍龍村 0.4.23\n\n- **手機端訂閱帳號互動登入與新增**：陣營統一認證新增「建立並登入」流程，並支援直接在手機上開啟官方授權頁面、複製連結／裝置碼、貼上授權碼提交、登出與取消；完整支援 `AppState` 切換背景暫停與回前景自動輪詢，遇到短暫斷線保留授權碼輸入並提供「檢查狀態」按鈕，不再意外取消進行中的登入。\n- **支援 Team / Enterprise 與舊版帳號清理**：補齊 Team / Enterprise / Business / Google Workspace 方案顯示與組織工作區選取提示；手機與桌面端皆可移除已登入或預設中的舊版 `@bot-*` 個人帳號，並自動切回陣營預設通道。\n- **修復 Android 切換應用重連問題**：強化背景待機寬限（`180s`）、休眠喚醒探測重置與直連心跳（`75s`），減少切去瀏覽器授權或聊天軟體再切回時的無謂斷線重連。\n- **手機端全面健檢與介面修正**：移除舊版單 Bot 帳號設定殘留、修正 `ASMS` 入口與 `Model` 彈窗在 Android 狀態列與鍵盤下的版面裁切，補齊繁體中文日期「週」與多處缺漏翻譯。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.22",
           "versionCode": 402299,
@@ -1726,5 +1740,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-22T03:42:19Z"
+  "generatedAt": "2026-12-22T11:34:09Z"
 }
