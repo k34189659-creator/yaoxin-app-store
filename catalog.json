@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.23",
-        "versionCode": 402399,
-        "tag": "dragonvillage-v0.4.23",
-        "releaseName": "龍龍村 0.4.23",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.23",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.23/yaoxin-dragonvillage-0.4.23.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.23.apk",
-        "sha256": "283e38308208997220267e719aecb3172fedfdbf91a6ccd481bb58c109c1541e",
-        "sizeBytes": 64713667,
-        "publishedAt": "2026-12-22T11:32:11Z",
-        "changelog": "### 龍龍村 0.4.23\n\n- **手機端訂閱帳號互動登入與新增**：陣營統一認證新增「建立並登入」流程，並支援直接在手機上開啟官方授權頁面、複製連結／裝置碼、貼上授權碼提交、登出與取消；完整支援 `AppState` 切換背景暫停與回前景自動輪詢，遇到短暫斷線保留授權碼輸入並提供「檢查狀態」按鈕，不再意外取消進行中的登入。\n- **支援 Team / Enterprise 與舊版帳號清理**：補齊 Team / Enterprise / Business / Google Workspace 方案顯示與組織工作區選取提示；手機與桌面端皆可移除已登入或預設中的舊版 `@bot-*` 個人帳號，並自動切回陣營預設通道。\n- **修復 Android 切換應用重連問題**：強化背景待機寬限（`180s`）、休眠喚醒探測重置與直連心跳（`75s`），減少切去瀏覽器授權或聊天軟體再切回時的無謂斷線重連。\n- **手機端全面健檢與介面修正**：移除舊版單 Bot 帳號設定殘留、修正 `ASMS` 入口與 `Model` 彈窗在 Android 狀態列與鍵盤下的版面裁切，補齊繁體中文日期「週」與多處缺漏翻譯。",
+        "versionName": "0.4.24",
+        "versionCode": 402499,
+        "tag": "dragonvillage-v0.4.24",
+        "releaseName": "龍龍村 0.4.24",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.24",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.24/yaoxin-dragonvillage-0.4.24.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.24.apk",
+        "sha256": "8880c18bf99d929f1c2cbb00f0d8cc529b7358567acac87501474c54c910ce3b",
+        "sizeBytes": 64721859,
+        "publishedAt": "2026-12-22T13:19:44Z",
+        "changelog": "### 龍龍村 0.4.24\n\n- 修正 Android 手機版滑動手勢被訊息攔截的問題：對話氣泡、程式碼、表格預覽、卡片、公共大廳與村莊共用區停用內聯 `selectable` 攔截，右滑開啟左側 Bot 列表更順手；長按訊息仍可一鍵「複製」或進入「選擇文字」視窗自由選取，iOS 原生行為不變。\n- 強化左側抽屜滑動靈敏度與單手起始範圍，並維持左側系統返回手勢安全邊界。\n- 修正從 Bot 進入大型居民記憶時導致斷線的問題：搭配電腦端背景執行緒讀取與 4MB 回應防護，避免事件迴圈凍結與連線中斷。\n- 優化 ASMS 審閱進度顯示：全部審閱完成時清楚標示「已完成（N/N）」並區分各狀態人數，避免誤判。\n- 同步補齊四大陣營住民的 ASMS 記憶系統指引與維護手冊。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.24",
+          "versionCode": 402499,
+          "tag": "dragonvillage-v0.4.24",
+          "releaseName": "龍龍村 0.4.24",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.24",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.24/yaoxin-dragonvillage-0.4.24.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.24.apk",
+          "sha256": "8880c18bf99d929f1c2cbb00f0d8cc529b7358567acac87501474c54c910ce3b",
+          "sizeBytes": 64721859,
+          "publishedAt": "2026-12-22T13:19:44Z",
+          "changelog": "### 龍龍村 0.4.24\n\n- 修正 Android 手機版滑動手勢被訊息攔截的問題：對話氣泡、程式碼、表格預覽、卡片、公共大廳與村莊共用區停用內聯 `selectable` 攔截，右滑開啟左側 Bot 列表更順手；長按訊息仍可一鍵「複製」或進入「選擇文字」視窗自由選取，iOS 原生行為不變。\n- 強化左側抽屜滑動靈敏度與單手起始範圍，並維持左側系統返回手勢安全邊界。\n- 修正從 Bot 進入大型居民記憶時導致斷線的問題：搭配電腦端背景執行緒讀取與 4MB 回應防護，避免事件迴圈凍結與連線中斷。\n- 優化 ASMS 審閱進度顯示：全部審閱完成時清楚標示「已完成（N/N）」並區分各狀態人數，避免誤判。\n- 同步補齊四大陣營住民的 ASMS 記憶系統指引與維護手冊。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.23",
           "versionCode": 402399,
@@ -1740,5 +1754,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-22T11:34:09Z"
+  "generatedAt": "2026-12-22T13:21:51Z"
 }
