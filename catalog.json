@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.26",
-        "versionCode": 402699,
-        "tag": "dragonvillage-v0.4.26",
-        "releaseName": "龍龍村 0.4.26",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.26",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.26/yaoxin-dragonvillage-0.4.26.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.26.apk",
-        "sha256": "96a36ec46f9ed103e97bccb4c9850183f3bfe3e7339f0aca1b515cecd7f7dc18",
-        "sizeBytes": 89696009,
-        "publishedAt": "2026-12-22T18:40:15Z",
-        "changelog": "- 新增「自動語義與自我認知（預熱）」設定介面，支援切換自動語義處理與立即觸發村莊語義整理\n- 強化外部連結安全性：嚴格驗證 `http://` / `https://` 網址協議並拒絕內嵌帳密資訊\n- 同步龍龍村 `0.4.26`（ASMS L3 自我認知、自動預熱召回、儲存壓縮、營地技能隔離與安全性加固）",
+        "versionName": "0.4.28",
+        "versionCode": 402899,
+        "tag": "dragonvillage-v0.4.28",
+        "releaseName": "龍龍村 0.4.28",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.28",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.28/yaoxin-dragonvillage-0.4.28.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.28.apk",
+        "sha256": "cdc6183bc1bd1381396608eba06f630421d6e326ddee2c55cf9538d50631ac5d",
+        "sizeBytes": 64615363,
+        "publishedAt": "2026-12-22T21:25:26Z",
+        "changelog": "版本 0.4.28（versionCode 402899）",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.28",
+          "versionCode": 402899,
+          "tag": "dragonvillage-v0.4.28",
+          "releaseName": "龍龍村 0.4.28",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.28",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.28/yaoxin-dragonvillage-0.4.28.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.28.apk",
+          "sha256": "cdc6183bc1bd1381396608eba06f630421d6e326ddee2c55cf9538d50631ac5d",
+          "sizeBytes": 64615363,
+          "publishedAt": "2026-12-22T21:25:26Z",
+          "changelog": "版本 0.4.28（versionCode 402899）",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.26",
           "versionCode": 402699,
@@ -1782,5 +1796,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-22T18:41:34Z"
+  "generatedAt": "2026-12-22T21:26:42Z"
 }
