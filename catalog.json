@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.20",
-        "versionCode": 402099,
-        "tag": "dragonvillage-v0.4.20",
-        "releaseName": "龍龍村 0.4.20",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.20",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.20/yaoxin-dragonvillage-0.4.20.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.20.apk",
-        "sha256": "3fe090165921bd961a61ecf9b494a03d17863ba7922b8b6b63d22b5ef77e4257",
-        "sizeBytes": 64652227,
-        "publishedAt": "2026-12-22T01:17:40Z",
-        "changelog": "- 新增獨立「權限」設定分類：整合「批量權限」、「審批模型」與全域「電腦操控」總開關，集中管理不再散落各處\n- 設定介面全面精簡與預設全程 ASMS 記憶：移除衝突的舊版原生記憶、Agent 預設、舊式單 Bot API 與手動能力掛載，村莊功能開關不再提供 ASMS 關閉選項\n- 陣營帳號顯示與密鑰管理精簡：登入後自動隱藏多餘的未登入佔位帳號（保留單一乾淨入口）；密鑰頁面移除重複的 GITHUB_TOKEN 列\n- 用量統計顯示最佳化：將舊版 `@bot-*` 原始通道標籤自動轉為易讀陣營名稱（Antigravity、Codex CLI、Claude Code 等）\n- 延續並整合 0.4.19 核心體驗：統一系統 API 金鑰池與模型自動拉取、同陣營多帳號手動切換與合規審閱鎖、DSH-Go 風格「訂閱／API」分頁模型選單、聊天內即時額度膠囊、Bot 頭像上下文視窗與 Token 用量明細、聊天隨鍵盤自動捲動不擋訊息\n- 保留正式粉龍圖示與 16KB 對齊簽章，支援由 `0.4.19` 一鍵覆蓋升級",
+        "versionName": "0.4.21",
+        "versionCode": 402199,
+        "tag": "dragonvillage-v0.4.21",
+        "releaseName": "龍龍村 0.4.21",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.21",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.21/yaoxin-dragonvillage-0.4.21.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.21.apk",
+        "sha256": "8da708a4501cac5408c8b21a80e0e27cde66b22e44356aec8cd3dd926ddf3c2b",
+        "sizeBytes": 64660419,
+        "publishedAt": "2026-12-22T03:06:03Z",
+        "changelog": "版本 0.4.21（versionCode 402199）",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.21",
+          "versionCode": 402199,
+          "tag": "dragonvillage-v0.4.21",
+          "releaseName": "龍龍村 0.4.21",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.21",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.21/yaoxin-dragonvillage-0.4.21.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.21.apk",
+          "sha256": "8da708a4501cac5408c8b21a80e0e27cde66b22e44356aec8cd3dd926ddf3c2b",
+          "sizeBytes": 64660419,
+          "publishedAt": "2026-12-22T03:06:03Z",
+          "changelog": "版本 0.4.21（versionCode 402199）",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.20",
           "versionCode": 402099,
@@ -1698,5 +1712,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-22T01:20:35Z"
+  "generatedAt": "2026-12-22T03:12:20Z"
 }
