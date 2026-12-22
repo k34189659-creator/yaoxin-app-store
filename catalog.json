@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.25",
-        "versionCode": 402599,
-        "tag": "dragonvillage-v0.4.25",
-        "releaseName": "龍龍村 0.4.25",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.25",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.25/yaoxin-dragonvillage-0.4.25.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.25.apk",
-        "sha256": "0a4183ce8365c8091b64ad5c7e00510cf55954280423ed31625f7c810e883349",
-        "sizeBytes": 64725955,
-        "publishedAt": "2026-12-22T14:58:10Z",
-        "changelog": "- **新增手機端「插話 (Steer)」**：Bot 執行回合中輸入文字或附件時，輸入框旁新增「插話」按鈕（直接以 `mode: 'steer'` 插話，一般送出按鈕維持排隊）；並於輸入卡頂部顯示排隊訊息列，支援一鍵「插話傳送」（呼叫 `bot-steer-queue`）。\n- **同步偏好設定**：手機端傳送行為現在完整支援電腦端「執行中按 Enter」的 `插話 / 排隊` 設定。\n- **修復重連重複載入問題**：同次主機啟動且 revision 未變更時，重連不再觸發整份 `since: -1` 全量重建與重複狀態輪詢，也不再造成畫面閃爍或捲動跳動；同時保留停機重啟與低 revision 回滾的完整安全重建。\n- **架構與相容性**：全數通過 `architecture-guard`、TypeScript 型別檢查與 665 項手機端單元測試，並維持官方 龍龍村 圖示與 `v1+v2+v3` 16KB 簽章。",
+        "versionName": "0.4.26",
+        "versionCode": 402699,
+        "tag": "dragonvillage-v0.4.26",
+        "releaseName": "龍龍村 0.4.26",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.26",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.26/yaoxin-dragonvillage-0.4.26.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.26.apk",
+        "sha256": "96a36ec46f9ed103e97bccb4c9850183f3bfe3e7339f0aca1b515cecd7f7dc18",
+        "sizeBytes": 89696009,
+        "publishedAt": "2026-12-22T18:40:15Z",
+        "changelog": "- 新增「自動語義與自我認知（預熱）」設定介面，支援切換自動語義處理與立即觸發村莊語義整理\n- 強化外部連結安全性：嚴格驗證 `http://` / `https://` 網址協議並拒絕內嵌帳密資訊\n- 同步龍龍村 `0.4.26`（ASMS L3 自我認知、自動預熱召回、儲存壓縮、營地技能隔離與安全性加固）",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.26",
+          "versionCode": 402699,
+          "tag": "dragonvillage-v0.4.26",
+          "releaseName": "龍龍村 0.4.26",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.26",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.26/yaoxin-dragonvillage-0.4.26.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.26.apk",
+          "sha256": "96a36ec46f9ed103e97bccb4c9850183f3bfe3e7339f0aca1b515cecd7f7dc18",
+          "sizeBytes": 89696009,
+          "publishedAt": "2026-12-22T18:40:15Z",
+          "changelog": "- 新增「自動語義與自我認知（預熱）」設定介面，支援切換自動語義處理與立即觸發村莊語義整理\n- 強化外部連結安全性：嚴格驗證 `http://` / `https://` 網址協議並拒絕內嵌帳密資訊\n- 同步龍龍村 `0.4.26`（ASMS L3 自我認知、自動預熱召回、儲存壓縮、營地技能隔離與安全性加固）",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.25",
           "versionCode": 402599,
@@ -1768,5 +1782,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-22T15:00:28Z"
+  "generatedAt": "2026-12-22T18:41:34Z"
 }
