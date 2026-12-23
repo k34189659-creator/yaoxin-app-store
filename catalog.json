@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.31",
-        "versionCode": 403199,
-        "tag": "dragonvillage-v0.4.31",
-        "releaseName": "龍龍村 0.4.31",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.31",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.31/yaoxin-dragonvillage-0.4.31.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.31.apk",
-        "sha256": "529f7383383ee42b3cc5431fb5427389760a51ae6b77ea885d6d1bc3bde0710a",
-        "sizeBytes": 64852931,
-        "publishedAt": "2026-12-23T10:16:08Z",
-        "changelog": "龍龍村 0.4.31 更新內容：\n\n1. 全村 22 位住民全新專屬 3D 立體頭像正式收錄（含小貓舟的摺紙輕舟、雙叉貓尾與小金鈴等所有住民自設計造型），可在頭像選單中逐一替換。\n2. 修正三位住民部分透明圖層的數值，讓 iOS/Android 靜態預覽與動態頭像都能正確顯示。\n3. 保留原有模型 ID、表情與動畫相容性，可由 0.4.30 直接覆蓋升級。",
+        "versionName": "0.4.33",
+        "versionCode": 403399,
+        "tag": "dragonvillage-v0.4.33",
+        "releaseName": "龍龍村 0.4.33",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.33",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.33/yaoxin-dragonvillage-0.4.33.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.33.apk",
+        "sha256": "77ed59e7e6e74587bec8c892cb0c4e15b32cb4db7d2df89e58bbac25422d2c92",
+        "sizeBytes": 64992195,
+        "publishedAt": "2026-12-23T19:53:19Z",
+        "changelog": "龍龍村 0.4.33 更新重點：\n- 龍龍村雙端品牌與使用手冊對齊\n- 新增「一對一聊天／工作組隊」雙分頁與通知／深連結定位\n- 新增唯讀工作動態看板、修復手機抽屜卸載與研究圓桌宿主控制\n- Claude Code 退役保護與既有住民設定提示\n- 三家引擎分流排隊與防卡死修正",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.33",
+          "versionCode": 403399,
+          "tag": "dragonvillage-v0.4.33",
+          "releaseName": "龍龍村 0.4.33",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.33",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.33/yaoxin-dragonvillage-0.4.33.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.33.apk",
+          "sha256": "77ed59e7e6e74587bec8c892cb0c4e15b32cb4db7d2df89e58bbac25422d2c92",
+          "sizeBytes": 64992195,
+          "publishedAt": "2026-12-23T19:53:19Z",
+          "changelog": "龍龍村 0.4.33 更新重點：\n- 龍龍村雙端品牌與使用手冊對齊\n- 新增「一對一聊天／工作組隊」雙分頁與通知／深連結定位\n- 新增唯讀工作動態看板、修復手機抽屜卸載與研究圓桌宿主控制\n- Claude Code 退役保護與既有住民設定提示\n- 三家引擎分流排隊與防卡死修正",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.31",
           "versionCode": 403199,
@@ -1824,5 +1838,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-23T10:17:03Z"
+  "generatedAt": "2026-12-23T19:53:59Z"
 }
