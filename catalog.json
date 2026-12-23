@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.33",
-        "versionCode": 403399,
-        "tag": "dragonvillage-v0.4.33",
-        "releaseName": "龍龍村 0.4.33",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.33",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.33/yaoxin-dragonvillage-0.4.33.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.33.apk",
-        "sha256": "77ed59e7e6e74587bec8c892cb0c4e15b32cb4db7d2df89e58bbac25422d2c92",
-        "sizeBytes": 64992195,
-        "publishedAt": "2026-12-23T19:53:19Z",
-        "changelog": "龍龍村 0.4.33 更新重點：\n- 龍龍村雙端品牌與使用手冊對齊\n- 新增「一對一聊天／工作組隊」雙分頁與通知／深連結定位\n- 新增唯讀工作動態看板、修復手機抽屜卸載與研究圓桌宿主控制\n- Claude Code 退役保護與既有住民設定提示\n- 三家引擎分流排隊與防卡死修正",
+        "versionName": "0.4.34",
+        "versionCode": 403499,
+        "tag": "dragonvillage-v0.4.34",
+        "releaseName": "龍龍村 0.4.34",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.34",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.34/yaoxin-dragonvillage-0.4.34.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.34.apk",
+        "sha256": "d3586656476b35c069ea710aee362c4c2dee66f0b2beb51a2a3b5dcc3cb06c88",
+        "sizeBytes": 65082307,
+        "publishedAt": "2026-12-23T23:39:58Z",
+        "changelog": "龍龍村 0.4.34 更新重點：\n- 研究圓桌全面升級「本人上桌」：獨立隔離會話、分層人格與非私密經歷、第 1 輪盲測即時進度計數與事件信封去重\n- 新增跨陣營「組隊頻道（Team Channel）」：上方共用進度交流板＋下方討論與點對點傳訊，附防燒額度與防循環護欄\n- 新增住民協作面板（桌機＋手機雙端同步），即時查看進行中工作與協作入口\n- ASMS vNext 階段對接：宿主認證 L2 參與回執自動入庫與源頭證據去重保護\n- 隔離工作區管理與雙端體驗、權限邊界及 MCP 工具預算強化",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.34",
+          "versionCode": 403499,
+          "tag": "dragonvillage-v0.4.34",
+          "releaseName": "龍龍村 0.4.34",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.34",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.34/yaoxin-dragonvillage-0.4.34.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.34.apk",
+          "sha256": "d3586656476b35c069ea710aee362c4c2dee66f0b2beb51a2a3b5dcc3cb06c88",
+          "sizeBytes": 65082307,
+          "publishedAt": "2026-12-23T23:39:58Z",
+          "changelog": "龍龍村 0.4.34 更新重點：\n- 研究圓桌全面升級「本人上桌」：獨立隔離會話、分層人格與非私密經歷、第 1 輪盲測即時進度計數與事件信封去重\n- 新增跨陣營「組隊頻道（Team Channel）」：上方共用進度交流板＋下方討論與點對點傳訊，附防燒額度與防循環護欄\n- 新增住民協作面板（桌機＋手機雙端同步），即時查看進行中工作與協作入口\n- ASMS vNext 階段對接：宿主認證 L2 參與回執自動入庫與源頭證據去重保護\n- 隔離工作區管理與雙端體驗、權限邊界及 MCP 工具預算強化",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.33",
           "versionCode": 403399,
@@ -1838,5 +1852,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-23T19:53:59Z"
+  "generatedAt": "2026-12-23T23:40:40Z"
 }
