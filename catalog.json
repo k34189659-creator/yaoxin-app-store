@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.30",
-        "versionCode": 403099,
-        "tag": "dragonvillage-v0.4.30",
-        "releaseName": "龍龍村 0.4.30",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.30",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.30/yaoxin-dragonvillage-0.4.30.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.30.apk",
-        "sha256": "f94f72308d1c2f4e3b19c6711dae54c8e92481d8c43a395c4bd663b4f2e53e19",
-        "sizeBytes": 64672707,
-        "publishedAt": "2026-12-23T02:17:23Z",
-        "changelog": "- **Antigravity 訂閱額度即時顯示**：Antigravity 陣營現在與 Codex、Claude Code 一樣支援顯示訂閱額度分組、剩餘百分比與重置時間（桌面端與手機端同步）。\n- **正式新增一鍵安全更新按鈕**：設定頁新增「龍龍村版本更新」入口，電腦端與已配對手機皆可掃描、校驗並遠端觸發村外獨立更新器；更新前自動冷備份程式與資料，新版本啟動異常時自動完整還原。\n- **住民可看見自己的形象**：新增 `view_my_avatar` 工具，住民現在可以實際看到自己的頭像與外觀。\n- **聊天內圖片顯示與一鍵下載**：新增 `send_image` 工具與受控媒體儲存，住民生成或傳送的圖片會直接顯示在對話中，電腦端與手機端皆支援查看原圖與一鍵儲存／下載。\n- 保留正式粉龍圖示與 `v1+v2+v3` 16KB 對齊簽章，支援由 `0.4.28` 直接覆蓋升級。",
+        "versionName": "0.4.31",
+        "versionCode": 403199,
+        "tag": "dragonvillage-v0.4.31",
+        "releaseName": "龍龍村 0.4.31",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.31",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.31/yaoxin-dragonvillage-0.4.31.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.31.apk",
+        "sha256": "529f7383383ee42b3cc5431fb5427389760a51ae6b77ea885d6d1bc3bde0710a",
+        "sizeBytes": 64852931,
+        "publishedAt": "2026-12-23T10:16:08Z",
+        "changelog": "龍龍村 0.4.31 更新內容：\n\n1. 全村 22 位住民全新專屬 3D 立體頭像正式收錄（含小貓舟的摺紙輕舟、雙叉貓尾與小金鈴等所有住民自設計造型），可在頭像選單中逐一替換。\n2. 修正三位住民部分透明圖層的數值，讓 iOS/Android 靜態預覽與動態頭像都能正確顯示。\n3. 保留原有模型 ID、表情與動畫相容性，可由 0.4.30 直接覆蓋升級。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.31",
+          "versionCode": 403199,
+          "tag": "dragonvillage-v0.4.31",
+          "releaseName": "龍龍村 0.4.31",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.31",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.31/yaoxin-dragonvillage-0.4.31.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.31.apk",
+          "sha256": "529f7383383ee42b3cc5431fb5427389760a51ae6b77ea885d6d1bc3bde0710a",
+          "sizeBytes": 64852931,
+          "publishedAt": "2026-12-23T10:16:08Z",
+          "changelog": "龍龍村 0.4.31 更新內容：\n\n1. 全村 22 位住民全新專屬 3D 立體頭像正式收錄（含小貓舟的摺紙輕舟、雙叉貓尾與小金鈴等所有住民自設計造型），可在頭像選單中逐一替換。\n2. 修正三位住民部分透明圖層的數值，讓 iOS/Android 靜態預覽與動態頭像都能正確顯示。\n3. 保留原有模型 ID、表情與動畫相容性，可由 0.4.30 直接覆蓋升級。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.30",
           "versionCode": 403099,
@@ -1810,5 +1824,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-23T02:19:33Z"
+  "generatedAt": "2026-12-23T10:17:03Z"
 }
