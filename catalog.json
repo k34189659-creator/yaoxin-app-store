@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.34",
-        "versionCode": 403499,
-        "tag": "dragonvillage-v0.4.34",
-        "releaseName": "龍龍村 0.4.34",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.34",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.34/yaoxin-dragonvillage-0.4.34.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.34.apk",
-        "sha256": "d3586656476b35c069ea710aee362c4c2dee66f0b2beb51a2a3b5dcc3cb06c88",
-        "sizeBytes": 65082307,
-        "publishedAt": "2026-12-23T23:39:58Z",
-        "changelog": "龍龍村 0.4.34 更新重點：\n- 研究圓桌全面升級「本人上桌」：獨立隔離會話、分層人格與非私密經歷、第 1 輪盲測即時進度計數與事件信封去重\n- 新增跨陣營「組隊頻道（Team Channel）」：上方共用進度交流板＋下方討論與點對點傳訊，附防燒額度與防循環護欄\n- 新增住民協作面板（桌機＋手機雙端同步），即時查看進行中工作與協作入口\n- ASMS vNext 階段對接：宿主認證 L2 參與回執自動入庫與源頭證據去重保護\n- 隔離工作區管理與雙端體驗、權限邊界及 MCP 工具預算強化",
+        "versionName": "0.4.35",
+        "versionCode": 403599,
+        "tag": "dragonvillage-v0.4.35",
+        "releaseName": "龍龍村 0.4.35",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.35",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.35/yaoxin-dragonvillage-0.4.35.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.35.apk",
+        "sha256": "c34ed37f78a2cf673619eb12146d755a888945e0353c45696aae34fc6fef8029",
+        "sizeBytes": 65172419,
+        "publishedAt": "2026-12-24T07:24:30Z",
+        "changelog": "龍龍村 0.4.35 更新重點：\n- 介面四連修與雙端視覺打磨，操作與版面更俐落順手\n- 雙端新增批量切換模型與帳號，一次調整多位住民設定更省時\n- 組隊頻道新增成員管理與刪除頻道，跨組協作更好整理\n- 全村效能去卡頓優化，雙端長聊與切換流暢度再提升\n- 小鈴升級通用貼心管家主動巡邏，狀態關懷與提醒更即時\n- 支援原生 ChatGPT 多槽與離線 Office 文件檢視／處理能力\n- ASMS Phase 2 進階落地，強化長期記憶品質與認知穩定性",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.35",
+          "versionCode": 403599,
+          "tag": "dragonvillage-v0.4.35",
+          "releaseName": "龍龍村 0.4.35",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.35",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.35/yaoxin-dragonvillage-0.4.35.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.35.apk",
+          "sha256": "c34ed37f78a2cf673619eb12146d755a888945e0353c45696aae34fc6fef8029",
+          "sizeBytes": 65172419,
+          "publishedAt": "2026-12-24T07:24:30Z",
+          "changelog": "龍龍村 0.4.35 更新重點：\n- 介面四連修與雙端視覺打磨，操作與版面更俐落順手\n- 雙端新增批量切換模型與帳號，一次調整多位住民設定更省時\n- 組隊頻道新增成員管理與刪除頻道，跨組協作更好整理\n- 全村效能去卡頓優化，雙端長聊與切換流暢度再提升\n- 小鈴升級通用貼心管家主動巡邏，狀態關懷與提醒更即時\n- 支援原生 ChatGPT 多槽與離線 Office 文件檢視／處理能力\n- ASMS Phase 2 進階落地，強化長期記憶品質與認知穩定性",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.34",
           "versionCode": 403499,
@@ -1852,5 +1866,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-23T23:40:40Z"
+  "generatedAt": "2026-12-24T07:26:07Z"
 }
