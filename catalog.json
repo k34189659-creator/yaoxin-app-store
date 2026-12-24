@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.35",
-        "versionCode": 403599,
-        "tag": "dragonvillage-v0.4.35",
-        "releaseName": "龍龍村 0.4.35",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.35",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.35/yaoxin-dragonvillage-0.4.35.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.35.apk",
-        "sha256": "c34ed37f78a2cf673619eb12146d755a888945e0353c45696aae34fc6fef8029",
-        "sizeBytes": 65172419,
-        "publishedAt": "2026-12-24T07:24:30Z",
-        "changelog": "龍龍村 0.4.35 更新重點：\n- 介面四連修與雙端視覺打磨，操作與版面更俐落順手\n- 雙端新增批量切換模型與帳號，一次調整多位住民設定更省時\n- 組隊頻道新增成員管理與刪除頻道，跨組協作更好整理\n- 全村效能去卡頓優化，雙端長聊與切換流暢度再提升\n- 小鈴升級通用貼心管家主動巡邏，狀態關懷與提醒更即時\n- 支援原生 ChatGPT 多槽與離線 Office 文件檢視／處理能力\n- ASMS Phase 2 進階落地，強化長期記憶品質與認知穩定性",
+        "versionName": "0.4.36",
+        "versionCode": 403699,
+        "tag": "dragonvillage-v0.4.36",
+        "releaseName": "龍龍村 0.4.36",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.36",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.36/yaoxin-dragonvillage-0.4.36.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.36.apk",
+        "sha256": "d8254700921cddaaf86471aa5c02e24bd6238fc7828f6e1737997d3ab43b525c",
+        "sizeBytes": 65262531,
+        "publishedAt": "2026-12-24T13:14:11Z",
+        "changelog": "龍龍村 0.4.36 更新重點：\n- 單一隊伍主檔三視圖合體：群組、組隊頻道與協作看板整合操作更直覺流暢\n- 手機離線 Outbox 與有序事件續傳：斷網暫存不漏訊，重連自動依序續傳同步\n- ChatGPT 多帳號槽位完整管理：支援雙端檢視、切換與管理多組槽位\n- ASMS 離主執行緒寫記憶與十萬筆增量索引：長期累積與查詢記憶不卡主畫面\n- 快取感知長對話局部遮蔽：降低長對話延遲並優化上下文效率\n- 跨陣營共帳訂閱限流與預算硬煞車：防止併發搶額度與背景過量消耗\n- 全引擎 MCP 漸進揭露與一致性熱備份：強化工具承載能力與備份還原安全",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.36",
+          "versionCode": 403699,
+          "tag": "dragonvillage-v0.4.36",
+          "releaseName": "龍龍村 0.4.36",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.36",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.36/yaoxin-dragonvillage-0.4.36.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.36.apk",
+          "sha256": "d8254700921cddaaf86471aa5c02e24bd6238fc7828f6e1737997d3ab43b525c",
+          "sizeBytes": 65262531,
+          "publishedAt": "2026-12-24T13:14:11Z",
+          "changelog": "龍龍村 0.4.36 更新重點：\n- 單一隊伍主檔三視圖合體：群組、組隊頻道與協作看板整合操作更直覺流暢\n- 手機離線 Outbox 與有序事件續傳：斷網暫存不漏訊，重連自動依序續傳同步\n- ChatGPT 多帳號槽位完整管理：支援雙端檢視、切換與管理多組槽位\n- ASMS 離主執行緒寫記憶與十萬筆增量索引：長期累積與查詢記憶不卡主畫面\n- 快取感知長對話局部遮蔽：降低長對話延遲並優化上下文效率\n- 跨陣營共帳訂閱限流與預算硬煞車：防止併發搶額度與背景過量消耗\n- 全引擎 MCP 漸進揭露與一致性熱備份：強化工具承載能力與備份還原安全",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.35",
           "versionCode": 403599,
@@ -1866,5 +1880,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-24T07:26:07Z"
+  "generatedAt": "2026-12-24T13:15:50Z"
 }
