@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.41",
-        "versionCode": 404199,
-        "tag": "dragonvillage-v0.4.41",
-        "releaseName": "龍龍村 0.4.41",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.41",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.41/yaoxin-dragonvillage-0.4.41.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.41.apk",
-        "sha256": "38aba59df73c3b316f7897e048cc3f2d679596a4c5243e56c85f9c1f4bdc5502",
-        "sizeBytes": 64439179,
-        "publishedAt": "2026-12-25T12:45:07Z",
-        "changelog": "龍龍村 0.4.41 穩定性、記憶保全與手機通知頭像升級：\n- 手機通知頭像專屬化：進行中／思考中即時通知、私訊與群組通知改為顯示對應龍龍／群組頭像（無自訂頭像自動繪製專屬底色＋字印圓角頭像），不再退回通用圖標；\n- 修復手機長篇 Markdown 含多張內嵌圖片泡泡渲染崩潰，異常圖片連結優雅降級並提供重試按鈕；\n- 強化全鏈路記憶保全與換段交接機制（反失憶保護、換段即時落盤與暖機補齊、自我認知歸屬隔離）；\n- 修正 Windows 打包驗證腳本於 Windows PowerShell 5.1 環境之相容性。",
+        "versionName": "0.4.42",
+        "versionCode": 404299,
+        "tag": "dragonvillage-v0.4.42",
+        "releaseName": "龍龍村 0.4.42",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.42",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.42/yaoxin-dragonvillage-0.4.42.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.42.apk",
+        "sha256": "3f22937421aa0450eb2320d333507124e79e4a9c817ce57c8539837b6433816c",
+        "sizeBytes": 64427249,
+        "publishedAt": "2026-12-25T17:15:28Z",
+        "changelog": "- 新增全村自由交流房（自由閒聊模式），支援最多 48 位住民同群自由暢聊\n- 手機端新增自由閒聊控制條（本輪進度、「先安靜」與一鍵「繼續聊」）與本輪暫歇提醒\n- 修正群組詳情／設定與事件通道對自由閒聊模式的完整支援",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.42",
+          "versionCode": 404299,
+          "tag": "dragonvillage-v0.4.42",
+          "releaseName": "龍龍村 0.4.42",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.42",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.42/yaoxin-dragonvillage-0.4.42.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.42.apk",
+          "sha256": "3f22937421aa0450eb2320d333507124e79e4a9c817ce57c8539837b6433816c",
+          "sizeBytes": 64427249,
+          "publishedAt": "2026-12-25T17:15:28Z",
+          "changelog": "- 新增全村自由交流房（自由閒聊模式），支援最多 48 位住民同群自由暢聊\n- 手機端新增自由閒聊控制條（本輪進度、「先安靜」與一鍵「繼續聊」）與本輪暫歇提醒\n- 修正群組詳情／設定與事件通道對自由閒聊模式的完整支援",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.41",
           "versionCode": 404199,
@@ -1936,5 +1950,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-25T12:46:29Z"
+  "generatedAt": "2026-12-25T17:16:20Z"
 }
