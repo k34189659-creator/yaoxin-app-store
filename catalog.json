@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.38",
-        "versionCode": 403899,
-        "tag": "dragonvillage-v0.4.38",
-        "releaseName": "龍龍村 0.4.38",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.38",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.38/yaoxin-dragonvillage-0.4.38.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.38.apk",
-        "sha256": "4fc6cc2eb425800f543ee1de4d34e1b807950b96f9718d55bee2b730668c8bc7",
-        "sizeBytes": 65393603,
-        "publishedAt": "2026-12-24T18:56:05Z",
-        "changelog": "龍龍村 0.4.38 更新重點：\n- 全鏈路大記憶與長對話流暢度大升級：後端零重讀快取、ASMS 老住民與十萬筆記憶熱路徑提速數十倍、電腦與手機長對話串流增量渲染與舊段虛擬化防卡\n- 手機介面大精修：消滅頂部多層堆疊、加寬群組對話氣泡、重新設計清爽分組版「選擇審閱來源」、補齊 67+ 條中文化翻譯與安全底部留白\n- 修復「進度白板」接通群內階段目標／任務／待辦清單，並修復舊獨立頻道刪除與即時刷新",
+        "versionName": "0.4.40",
+        "versionCode": 404099,
+        "tag": "dragonvillage-v0.4.40",
+        "releaseName": "龍龍村 0.4.40",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.40",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.40/yaoxin-dragonvillage-0.4.40.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.40.apk",
+        "sha256": "d40ae72b302cff39f1d8222a22fdd33be17cba01af89c114632a2e92c45bc116",
+        "sizeBytes": 65475523,
+        "publishedAt": "2026-12-25T01:13:22Z",
+        "changelog": "龍龍村 0.4.40 雙端流暢度與跨端體驗升級：\n- 新增私聊「龍龍村純聊天模式（village-chat）」，支援更輕快自然的日常對話；\n- 強化跨環境交接與免無效壓縮（no-compact & handoff），避免切換環境時遺失脈絡；\n- 手機版體驗升級：解鎖發送與即時引導（unlock & steer）、配額狀態即時刷新、工作站與助手補齊；\n- 後端並發與串流節流全面最佳化（執行閘門、4 級 VIP 排程防驚群與焦點串流批次更新），長任務期間依然順暢。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.40",
+          "versionCode": 404099,
+          "tag": "dragonvillage-v0.4.40",
+          "releaseName": "龍龍村 0.4.40",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.40",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.40/yaoxin-dragonvillage-0.4.40.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.40.apk",
+          "sha256": "d40ae72b302cff39f1d8222a22fdd33be17cba01af89c114632a2e92c45bc116",
+          "sizeBytes": 65475523,
+          "publishedAt": "2026-12-25T01:13:22Z",
+          "changelog": "龍龍村 0.4.40 雙端流暢度與跨端體驗升級：\n- 新增私聊「龍龍村純聊天模式（village-chat）」，支援更輕快自然的日常對話；\n- 強化跨環境交接與免無效壓縮（no-compact & handoff），避免切換環境時遺失脈絡；\n- 手機版體驗升級：解鎖發送與即時引導（unlock & steer）、配額狀態即時刷新、工作站與助手補齊；\n- 後端並發與串流節流全面最佳化（執行閘門、4 級 VIP 排程防驚群與焦點串流批次更新），長任務期間依然順暢。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.38",
           "versionCode": 403899,
@@ -1908,5 +1922,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-24T18:57:24Z"
+  "generatedAt": "2026-12-25T01:14:36Z"
 }
