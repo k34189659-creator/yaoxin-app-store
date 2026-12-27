@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.42",
-        "versionCode": 404299,
-        "tag": "dragonvillage-v0.4.42",
-        "releaseName": "龍龍村 0.4.42",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.42",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.42/yaoxin-dragonvillage-0.4.42.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.42.apk",
-        "sha256": "3f22937421aa0450eb2320d333507124e79e4a9c817ce57c8539837b6433816c",
-        "sizeBytes": 64427249,
-        "publishedAt": "2026-12-25T17:15:28Z",
-        "changelog": "- 新增全村自由交流房（自由閒聊模式），支援最多 48 位住民同群自由暢聊\n- 手機端新增自由閒聊控制條（本輪進度、「先安靜」與一鍵「繼續聊」）與本輪暫歇提醒\n- 修正群組詳情／設定與事件通道對自由閒聊模式的完整支援",
+        "versionName": "0.4.44",
+        "versionCode": 404499,
+        "tag": "dragonvillage-v0.4.44",
+        "releaseName": "龍龍村 0.4.44",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.44",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.44/yaoxin-dragonvillage-0.4.44.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.44.apk",
+        "sha256": "93ee999e01f26561b2e8eb13f7c5a4d295b65ac54e6eb55e396b0f4f6dd1325e",
+        "sizeBytes": 45214339,
+        "publishedAt": "2026-12-27T21:47:04Z",
+        "changelog": "- 同步 NativeQA5 0.4.44 正式版快照（arm64-v8a 單架構最佳化）\n- 優化聊天框選模取消與返回保留草稿、額度與工具狀態顯示、工作板及斷線續接體驗",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.44",
+          "versionCode": 404499,
+          "tag": "dragonvillage-v0.4.44",
+          "releaseName": "龍龍村 0.4.44",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.44",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.44/yaoxin-dragonvillage-0.4.44.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.44.apk",
+          "sha256": "93ee999e01f26561b2e8eb13f7c5a4d295b65ac54e6eb55e396b0f4f6dd1325e",
+          "sizeBytes": 45214339,
+          "publishedAt": "2026-12-27T21:47:04Z",
+          "changelog": "- 同步 NativeQA5 0.4.44 正式版快照（arm64-v8a 單架構最佳化）\n- 優化聊天框選模取消與返回保留草稿、額度與工具狀態顯示、工作板及斷線續接體驗",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.42",
           "versionCode": 404299,
@@ -1950,5 +1964,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-25T17:16:20Z"
+  "generatedAt": "2026-12-27T21:47:48Z"
 }
