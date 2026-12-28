@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.51",
-        "versionCode": 405199,
-        "tag": "dragonvillage-v0.4.51",
-        "releaseName": "龍龍村 0.4.51",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.51",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.51/yaoxin-dragonvillage-0.4.51.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.51.apk",
-        "sha256": "893efd529b3f7c3fc69d56572e62db2c825a100a7c19c60590bf8b5dd64317ca",
+        "versionName": "0.4.52",
+        "versionCode": 405299,
+        "tag": "dragonvillage-v0.4.52",
+        "releaseName": "龍龍村 0.4.52",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.52",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.52/yaoxin-dragonvillage-0.4.52.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.52.apk",
+        "sha256": "357d7ae62bfde7096f1be9fdf017330e2259c9ed502dbb8358838170b12fe42c",
         "sizeBytes": 45547946,
-        "publishedAt": "2026-12-28T15:19:18Z",
-        "changelog": "龍龍村手機版 0.4.51（versionCode 405199，arm64-v8a）：聊天模型選單手動刷新防快速連點重複請求；暫時離線、查詢失敗或資料異常時保留原列表並顯示提示、不誤判帳號登出；關閉再開或切換主機／帳號後舊回覆不覆蓋目前畫面；對應 Windows 0.4.51，沿用原正式簽章保留配對與資料。",
+        "publishedAt": "2026-12-28T23:04:39Z",
+        "changelog": "龍龍村手機版 0.4.52（versionCode 405299，arm64-v8a）：對齊 Windows 0.4.52 記憶審閱與召回更新，同步版號與離線更新說明；沿用原正式簽章與應用識別，覆蓋安裝保留既有配對、草稿與資料。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.52",
+          "versionCode": 405299,
+          "tag": "dragonvillage-v0.4.52",
+          "releaseName": "龍龍村 0.4.52",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.52",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.52/yaoxin-dragonvillage-0.4.52.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.52.apk",
+          "sha256": "357d7ae62bfde7096f1be9fdf017330e2259c9ed502dbb8358838170b12fe42c",
+          "sizeBytes": 45547946,
+          "publishedAt": "2026-12-28T23:04:39Z",
+          "changelog": "龍龍村手機版 0.4.52（versionCode 405299，arm64-v8a）：對齊 Windows 0.4.52 記憶審閱與召回更新，同步版號與離線更新說明；沿用原正式簽章與應用識別，覆蓋安裝保留既有配對、草稿與資料。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.51",
           "versionCode": 405199,
@@ -1978,5 +1992,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-28T15:20:43Z"
+  "generatedAt": "2026-12-28T23:05:24Z"
 }
