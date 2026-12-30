@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.57",
-        "versionCode": 405799,
-        "tag": "dragonvillage-v0.4.57",
-        "releaseName": "龍龍村 0.4.57",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.57",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.57/yaoxin-dragonvillage-0.4.57.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.57.apk",
-        "sha256": "51ac71f4e0eb1bce0a64ab23ab62a5b0d880a59dbb7780d80313562330575caa",
-        "sizeBytes": 45617578,
-        "publishedAt": "2026-12-29T21:58:39Z",
-        "changelog": "龍龍村手機版 0.4.57（405799，arm64-v8a）：搭配 Windows 0.4.57，在「電腦設定 → 權限 → 持續授權」顯示已確認的適用人數。主機尚未回覆、同步中或復原未完成時，不會提前顯示已全部開通。沿用原套件識別與正式簽章，請直接覆蓋更新。",
+        "versionName": "0.4.58",
+        "versionCode": 405899,
+        "tag": "dragonvillage-v0.4.58",
+        "releaseName": "龍龍村 0.4.58",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.58",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.58/yaoxin-dragonvillage-0.4.58.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.58.apk",
+        "sha256": "178267f8ef3a811e57eff2c05786f6bab57d813ec724a84b5a4bd01ffc6b92a5",
+        "sizeBytes": 45642154,
+        "publishedAt": "2026-12-30T10:46:56Z",
+        "changelog": "龍龍村手機版 0.4.58（405899，arm64-v8a）：不同電腦的聊天圖片和 Markdown 預覽分開快取。切換電腦或主機重新啟動後，舊請求不再回填新對話，也不會繼續索取下一段圖片。這次只更新手機，桌機版本不變。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.58",
+          "versionCode": 405899,
+          "tag": "dragonvillage-v0.4.58",
+          "releaseName": "龍龍村 0.4.58",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.58",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.58/yaoxin-dragonvillage-0.4.58.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.58.apk",
+          "sha256": "178267f8ef3a811e57eff2c05786f6bab57d813ec724a84b5a4bd01ffc6b92a5",
+          "sizeBytes": 45642154,
+          "publishedAt": "2026-12-30T10:46:56Z",
+          "changelog": "龍龍村手機版 0.4.58（405899，arm64-v8a）：不同電腦的聊天圖片和 Markdown 預覽分開快取。切換電腦或主機重新啟動後，舊請求不再回填新對話，也不會繼續索取下一段圖片。這次只更新手機，桌機版本不變。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.57",
           "versionCode": 405799,
@@ -2006,5 +2020,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-29T21:59:23Z"
+  "generatedAt": "2026-12-30T10:48:07Z"
 }
