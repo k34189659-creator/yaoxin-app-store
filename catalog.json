@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.61",
-        "versionCode": 406199,
-        "tag": "dragonvillage-v0.4.61",
-        "releaseName": "龍龍村 0.4.61",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.61",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.61/yaoxin-dragonvillage-0.4.61.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.61.apk",
-        "sha256": "0e038f4670a993500b57975c5533dc68690b8ff90eda668c17adfdf7d99dcaab",
-        "sizeBytes": 45670826,
-        "publishedAt": "2027-01-02T02:09:51Z",
-        "changelog": "龍龍村手機版 0.4.61（406199，arm64-v8a）\n\n配合 0.4.61 桌機版，手機上的審批卡可依主機提供的選項拒絕、允許一次或一律允許，並顯示授權範圍。電腦設定可查看和撤銷已記住的授權，並提供黑名單寬鬆模式設定。原生電腦操作新增接管、交還及允許前景操作的入口。實際可用選項與生效狀態以配對主機回覆為準。\n\n本版使用獨立的 0.4.61 手機源碼，未包含 0.4.60 未上架候選的手動歷史重載與取消排隊功能。已完成正式建置和靜態驗包；實機覆蓋安裝、配對重連、審批與接管、草稿保留、長對話及鎖屏通知尚未實測。",
+        "versionName": "0.4.64",
+        "versionCode": 406499,
+        "tag": "dragonvillage-v0.4.64",
+        "releaseName": "龍龍村 0.4.64",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.64",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.64/yaoxin-dragonvillage-0.4.64.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.64.apk",
+        "sha256": "88c1a1a3f75ba4e64240344666ec6a60f88d7cb360d39a9a692bf206f4ea2430",
+        "sizeBytes": 45674922,
+        "publishedAt": "2027-01-02T11:00:47Z",
+        "changelog": "龍龍村手機版 0.4.64（406499，arm64-v8a）\n\n修正私訊送出「/換段」後，指令已完成卻還留著待確認氣泡的問題。調整住民與群組頭像的載入方式，減少大量頭像同時讀取；附件上傳遇到主機忙碌或進度暫時停住時，會稍候再重試。\n\n建議搭配 0.4.64 電腦版使用。已完成正式建置、靜態驗包與簽章核對；手機實機覆蓋安裝、配對重連、換段與附件傳輸尚未實測。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.64",
+          "versionCode": 406499,
+          "tag": "dragonvillage-v0.4.64",
+          "releaseName": "龍龍村 0.4.64",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.64",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.64/yaoxin-dragonvillage-0.4.64.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.64.apk",
+          "sha256": "88c1a1a3f75ba4e64240344666ec6a60f88d7cb360d39a9a692bf206f4ea2430",
+          "sizeBytes": 45674922,
+          "publishedAt": "2027-01-02T11:00:47Z",
+          "changelog": "龍龍村手機版 0.4.64（406499，arm64-v8a）\n\n修正私訊送出「/換段」後，指令已完成卻還留著待確認氣泡的問題。調整住民與群組頭像的載入方式，減少大量頭像同時讀取；附件上傳遇到主機忙碌或進度暫時停住時，會稍候再重試。\n\n建議搭配 0.4.64 電腦版使用。已完成正式建置、靜態驗包與簽章核對；手機實機覆蓋安裝、配對重連、換段與附件傳輸尚未實測。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.61",
           "versionCode": 406199,
@@ -2034,5 +2048,5 @@
       ]
     }
   ],
-  "generatedAt": "2027-01-02T02:10:50Z"
+  "generatedAt": "2027-01-02T11:01:54Z"
 }
