@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.58",
-        "versionCode": 405899,
-        "tag": "dragonvillage-v0.4.58",
-        "releaseName": "龍龍村 0.4.58",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.58",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.58/yaoxin-dragonvillage-0.4.58.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.58.apk",
-        "sha256": "178267f8ef3a811e57eff2c05786f6bab57d813ec724a84b5a4bd01ffc6b92a5",
-        "sizeBytes": 45642154,
-        "publishedAt": "2026-12-30T10:46:56Z",
-        "changelog": "龍龍村手機版 0.4.58（405899，arm64-v8a）：不同電腦的聊天圖片和 Markdown 預覽分開快取。切換電腦或主機重新啟動後，舊請求不再回填新對話，也不會繼續索取下一段圖片。這次只更新手機，桌機版本不變。",
+        "versionName": "0.4.61",
+        "versionCode": 406199,
+        "tag": "dragonvillage-v0.4.61",
+        "releaseName": "龍龍村 0.4.61",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.61",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.61/yaoxin-dragonvillage-0.4.61.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.61.apk",
+        "sha256": "0e038f4670a993500b57975c5533dc68690b8ff90eda668c17adfdf7d99dcaab",
+        "sizeBytes": 45670826,
+        "publishedAt": "2027-01-02T02:09:51Z",
+        "changelog": "龍龍村手機版 0.4.61（406199，arm64-v8a）\n\n配合 0.4.61 桌機版，手機上的審批卡可依主機提供的選項拒絕、允許一次或一律允許，並顯示授權範圍。電腦設定可查看和撤銷已記住的授權，並提供黑名單寬鬆模式設定。原生電腦操作新增接管、交還及允許前景操作的入口。實際可用選項與生效狀態以配對主機回覆為準。\n\n本版使用獨立的 0.4.61 手機源碼，未包含 0.4.60 未上架候選的手動歷史重載與取消排隊功能。已完成正式建置和靜態驗包；實機覆蓋安裝、配對重連、審批與接管、草稿保留、長對話及鎖屏通知尚未實測。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.61",
+          "versionCode": 406199,
+          "tag": "dragonvillage-v0.4.61",
+          "releaseName": "龍龍村 0.4.61",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.61",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.61/yaoxin-dragonvillage-0.4.61.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.61.apk",
+          "sha256": "0e038f4670a993500b57975c5533dc68690b8ff90eda668c17adfdf7d99dcaab",
+          "sizeBytes": 45670826,
+          "publishedAt": "2027-01-02T02:09:51Z",
+          "changelog": "龍龍村手機版 0.4.61（406199，arm64-v8a）\n\n配合 0.4.61 桌機版，手機上的審批卡可依主機提供的選項拒絕、允許一次或一律允許，並顯示授權範圍。電腦設定可查看和撤銷已記住的授權，並提供黑名單寬鬆模式設定。原生電腦操作新增接管、交還及允許前景操作的入口。實際可用選項與生效狀態以配對主機回覆為準。\n\n本版使用獨立的 0.4.61 手機源碼，未包含 0.4.60 未上架候選的手動歷史重載與取消排隊功能。已完成正式建置和靜態驗包；實機覆蓋安裝、配對重連、審批與接管、草稿保留、長對話及鎖屏通知尚未實測。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.58",
           "versionCode": 405899,
@@ -2020,5 +2034,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-30T10:48:07Z"
+  "generatedAt": "2027-01-02T02:10:50Z"
 }
