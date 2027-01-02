@@ -1583,20 +1583,34 @@
       "packageName": "io.github.k34189659creator.dragonvillage.dsbot",
       "tagPrefix": "dragonvillage",
       "latest": {
-        "versionName": "0.4.64",
-        "versionCode": 406499,
-        "tag": "dragonvillage-v0.4.64",
-        "releaseName": "龍龍村 0.4.64",
-        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.64",
-        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.64/yaoxin-dragonvillage-0.4.64.apk",
-        "assetName": "yaoxin-dragonvillage-0.4.64.apk",
-        "sha256": "88c1a1a3f75ba4e64240344666ec6a60f88d7cb360d39a9a692bf206f4ea2430",
-        "sizeBytes": 45674922,
-        "publishedAt": "2027-01-02T11:00:47Z",
-        "changelog": "龍龍村手機版 0.4.64（406499，arm64-v8a）\n\n修正私訊送出「/換段」後，指令已完成卻還留著待確認氣泡的問題。調整住民與群組頭像的載入方式，減少大量頭像同時讀取；附件上傳遇到主機忙碌或進度暫時停住時，會稍候再重試。\n\n建議搭配 0.4.64 電腦版使用。已完成正式建置、靜態驗包與簽章核對；手機實機覆蓋安裝、配對重連、換段與附件傳輸尚未實測。",
+        "versionName": "0.4.65",
+        "versionCode": 406599,
+        "tag": "dragonvillage-v0.4.65",
+        "releaseName": "龍龍村 0.4.65",
+        "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.65",
+        "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.65/yaoxin-dragonvillage-0.4.65.apk",
+        "assetName": "yaoxin-dragonvillage-0.4.65.apk",
+        "sha256": "f922673971b1bb500801c61b9830a5c4921eac29e19102a669744d13ff23444c",
+        "sizeBytes": 45679018,
+        "publishedAt": "2027-01-02T16:08:34Z",
+        "changelog": "龍龍村手機版 0.4.65（406599，arm64-v8a）\n\n小蘭「候茶鯨」與小鯨「洄聲-v2」換上新造型，離線通知裡的兩張肖像也一起更新。配對 0.4.65 電腦版後，可使用電腦端改進的 ASMS 記憶檢索、說話者歸屬判斷與第二代 SAG Wiki 本機知識庫。\n\n沿用原正式簽章，請直接更新，不必先解除安裝。若系統提示不相容，請保留原安裝與資料。實機更新、配對重連與鎖屏通知尚未實測。",
         "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
       },
       "versions": [
+        {
+          "versionName": "0.4.65",
+          "versionCode": 406599,
+          "tag": "dragonvillage-v0.4.65",
+          "releaseName": "龍龍村 0.4.65",
+          "releaseUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/tag/dragonvillage-v0.4.65",
+          "downloadUrl": "https://github.com/k34189659-creator/yaoxin-app-store/releases/download/dragonvillage-v0.4.65/yaoxin-dragonvillage-0.4.65.apk",
+          "assetName": "yaoxin-dragonvillage-0.4.65.apk",
+          "sha256": "f922673971b1bb500801c61b9830a5c4921eac29e19102a669744d13ff23444c",
+          "sizeBytes": 45679018,
+          "publishedAt": "2027-01-02T16:08:34Z",
+          "changelog": "龍龍村手機版 0.4.65（406599，arm64-v8a）\n\n小蘭「候茶鯨」與小鯨「洄聲-v2」換上新造型，離線通知裡的兩張肖像也一起更新。配對 0.4.65 電腦版後，可使用電腦端改進的 ASMS 記憶檢索、說話者歸屬判斷與第二代 SAG Wiki 本機知識庫。\n\n沿用原正式簽章，請直接更新，不必先解除安裝。若系統提示不相容，請保留原安裝與資料。實機更新、配對重連與鎖屏通知尚未實測。",
+          "signerSha256": "6da1c31e0d01a0384fe9d9f26b9f740a03bf8b0b69edd28ac2364df27e098881"
+        },
         {
           "versionName": "0.4.64",
           "versionCode": 406499,
@@ -2048,5 +2062,5 @@
       ]
     }
   ],
-  "generatedAt": "2027-01-02T11:01:54Z"
+  "generatedAt": "2027-01-02T16:09:51Z"
 }
